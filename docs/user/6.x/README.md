@@ -26,7 +26,8 @@ JindoData 是阿里云开源大数据团队自研的数据湖存储加速套件�
 
 ## 发布版本
 
-#### JindoData 6.10.8，2026-08-21，[Release Note](6.10.9/release-notes.md) <span style="color:red">*[NEW]*</span>
+#### JindoData 6.10.10，2026-12-31，[Release Note](6.10.10/release-notes.md) <span style="color:red">*[NEW]*</span>
+#### JindoData 6.10.9，2026-10-23，[Release Note](6.10.9/release-notes.md)
 #### JindoData 6.10.8，2026-08-21，[Release Note](6.10.8/release-notes.md)
 #### JindoData 6.10.7，2026-07-13，[Release Note](6.10.7/release-notes.md)
 #### JindoData 6.10.6，2026-05-26，[Release Note](6.10.6/release-notes.md)
