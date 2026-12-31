@@ -1,5 +1,20 @@
 # JindoSDK Release History
 
+## 6.10.10, 2026-12-31
+
+### Release Summary
+
+JindoSDK 6.10.10 adds support for Hadoop 3.4.x and includes several bug fixes.
+
+### Introduction
+
+- Updated the [Maven repository for 6.10.10](jindosdk/oss-maven.md) and [download links](jindosdk/jindosdk_download.md).
+- Fixed a potential crash when using vectored reads on appendable OSS objects.
+- Added support for Hadoop 3.4.x.
+- Fixed an issue where requests to JindoAuth could hang if DNS resolution failed.
+- Fixed a race condition in passwordless authentication when using a custom ECS role name.
+- Fixed issues that could occur when an underlying file was modified while being read through JindoCache.
+
 ## 6.10.9, 2026-10-23
 
 ### Release Summary
@@ -8,7 +23,7 @@ Release of JindoSDK 6.10.9 official version features
 
 ### Introduction
 
-- JindoSDK updates [Maven repository for 6.10.9](jindosdk/oss-maven.md) and [download links](jindosdk/jindosdk_download.md).
+- JindoSDK updates [Maven repository for 6.10.9](https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.9/oss-maven.md) and [download links](https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.9/jindodata_download.md).
 - Fixed the lifecycle of prefetch callbacks.
 - Fixed str length alignment in the PyJindo write interface.
 - Support for configuring the delegation token renewal interval.

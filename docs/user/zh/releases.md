@@ -1,5 +1,20 @@
 # JindoSDK 版本记录
 
+## 6.10.10，2026-12-31
+
+### 版本概要
+
+发布 JindoSDK 6.10.10 正式版的功能
+
+### 介绍
+
+- JindoSDK 更新 [6.10.10 的 Maven 仓库](jindosdk/oss-maven.md) 和 [下载地址](jindosdk/jindosdk_download.md)。
+- 修复向量读读取 oss appendable 对象时可能导致 crash 的问题。
+- 支持 hadoop 3.4.x 版本。
+- 修复使用域名访问 jindoauth 时遇域名解析失败可能hang住的问题。
+- 修复使用 ECS 自定义角色名角色免密时的竞态问题。
+- 修复使用 JindoCache 读取文件时底层文件发生修改时的一些问题。
+
 ## 6.10.9，2026-10-23
 
 ### 版本概要
@@ -8,7 +23,7 @@
 
 ### 介绍
 
-- JindoSDK 更新 [6.10.9 的 Maven 仓库](jindosdk/oss-maven.md) 和 [下载地址](jindosdk/jindosdk_download.md)。
+- JindoSDK 更新 [6.10.9 的 Maven 仓库](https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.9/oss-maven.md) 和 [下载地址](https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.9/jindodata_download.md)。
 - 修复预读回调的生命周期
 - 修复 pyjindo write 接口 str 长度对齐
 - 支持配置 delegation token 更新频率
