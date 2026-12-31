@@ -1,0 +1,1423 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>历史版本 - AlibabaCloud JindoData</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
+        <link href="../css/version-select.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">AlibabaCloud JindoData</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="navitem">
+                                <a href=".." class="nav-link">首页</a>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">简介 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../oss/oss_introduction/" class="dropdown-item">OSS/OSS-HDFS 介绍</a>
+</li>
+                                    
+<li>
+    <a href="../oss/oss_quickstart/" class="dropdown-item">OSS/OSS-HDFS 快速入门</a>
+</li>
+                                    
+<li>
+    <a href="../oss/oss_ram_policy/" class="dropdown-item">OSS/OSS-HDFS RAM 配置</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">OSS-HDFS 功能介绍</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../oss/dls_trash_quickstart/" class="dropdown-item">OSS-HDFS 回收站</a>
+</li>
+            
+<li>
+    <a href="../oss/dls_snapshot_quickstart/" class="dropdown-item">OSS-HDFS 快照</a>
+</li>
+            
+<li>
+    <a href="../oss/dls_root_policy/" class="dropdown-item">OSS-HDFS 根路径改写</a>
+</li>
+            
+<li>
+    <a href="../oss/dls_protected_directories/" class="dropdown-item">OSS-HDFS 受保护目录</a>
+</li>
+            
+<li>
+    <a href="../oss/dls_dump_inventory_howto/" class="dropdown-item">OSS-HDFS 清单导出</a>
+</li>
+            
+<li>
+    <a href="../oss/dls_checksum/" class="dropdown-item">OSS-HDFS 文件校验</a>
+</li>
+            
+<li>
+    <a href="../oss/dls_atime/" class="dropdown-item">OSS-HDFS 文件访问时间戳</a>
+</li>
+            
+<li>
+    <a href="../jindofs/jindofs_acls/" class="dropdown-item">OSS-HDFS 权限管理</a>
+</li>
+            
+<li>
+    <a href="../jindofs/jindofs_archive_direct_read/" class="dropdown-item">OSS-HDFS 归档直读</a>
+</li>
+            
+<li>
+    <a href="../jindofs/jindofs_storagepolicy_restore/" class="dropdown-item">OSS-HDFS 存储冷热分层</a>
+</li>
+            
+<li>
+    <a href="../jindofs/jindofs_callerContext/" class="dropdown-item">OSS-HDFS 审计日志支持 CallerContext</a>
+</li>
+            
+<li>
+    <a href="../jindofs/jindofs_protected_directories/" class="dropdown-item">OSS-HDFS 目录保护</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Hadoop 生态 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../jindosdk/jindosdk_quickstart/" class="dropdown-item">快速入门</a>
+</li>
+                                    
+<li>
+    <a href="../jindosdk/jindosdk_deployment_hadoop/" class="dropdown-item">安装部署</a>
+</li>
+                                    
+<li>
+    <a href="../jindosdk/hadoop/jindosdk_ide_hadoop/" class="dropdown-item">开发和使用</a>
+</li>
+                                    
+<li>
+    <a href="../oss/usages/oss_hadoop_shell/" class="dropdown-item">HadoopShell</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">CredentialProvider</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindosdk/jindosdk_credential_provider/" class="dropdown-item">CredentialProvider 快速入门</a>
+</li>
+            
+<li>
+    <a href="../jindosdk/jindosdk_credential_provider_bucket/" class="dropdown-item">Bucket 级别配置 CredentialProvider</a>
+</li>
+    </ul>
+  </li>
+                                    
+<li>
+    <a href="../jindosdk/hive/jindosdk_on_hive/" class="dropdown-item">Hive</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">Spark</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindosdk/spark/jindosdk_on_spark/" class="dropdown-item">Spark 使用 JindoSDK 处理阿里云 OSS-HDFS 服务（JindoFS 服务）上的数据</a>
+</li>
+            
+<li>
+    <a href="../jindosdk/spark/jindosdk_ide_spark/" class="dropdown-item">Spark 使用 JindoSDK 在 IDE 开发调试</a>
+</li>
+    </ul>
+  </li>
+                                    
+<li>
+    <a href="../jindosdk/presto/jindosdk_on_presto/" class="dropdown-item">Presto</a>
+</li>
+                                    
+<li>
+    <a href="../jindosdk/hbase/jindosdk_on_hbase/" class="dropdown-item">Hbase</a>
+</li>
+                                    
+<li>
+    <a href="../jindosdk/flink/jindosdk_on_flink/" class="dropdown-item">Flink</a>
+</li>
+                                    
+<li>
+    <a href="../jindosdk/flume/jindosdk_on_flume/" class="dropdown-item">Flume</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">AI 生态 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../jindosdk/jindosdk_deployment_ai/" class="dropdown-item">安装部署</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">Fuse</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindofuse/jindofuse_quickstart/" class="dropdown-item">JindoFuse 快速入门</a>
+</li>
+            
+<li>
+    <a href="../oss/usages/oss_posix/" class="dropdown-item">用 POSIX 命令访问 OSS/OSS-HDFS</a>
+</li>
+    </ul>
+  </li>
+                                    
+<li>
+    <a href="../jindosdk/python/pyjindo_quickstart/" class="dropdown-item">Python</a>
+</li>
+                                    
+<li>
+    <a href="../jindosdk/tensorflow/jindosdk_on_tensorflow/" class="dropdown-item">Tensorflow</a>
+</li>
+                                    
+<li>
+    <a href="../fluid-jindoruntime/jindo_fluid_overview/" class="dropdown-item">Fluid JindoRuntime</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Jindo 工具 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoCli</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../oss/usages/oss_jindo_cli/" class="dropdown-item">JindoCli 快速入门</a>
+</li>
+            
+<li>
+    <a href="../jindosdk/jindosdk_cli_options/" class="dropdown-item">JindoCli 参数</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoFS Cli</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindofs/jindofs_client_tools/" class="dropdown-item">JindoFS Cli 快速入门</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoAuth</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindoauth/jindoauth_emr-next_kerberos/" class="dropdown-item">JindoAuth 快速入门</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoDistcp</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindotools/jindodistcp_quickstart/" class="dropdown-item">JindoDistcp 快速入门</a>
+</li>
+            
+<li>
+    <a href="../jindotools/jindodistcp_api_quickstart/" class="dropdown-item">使用 JindoDistcp API 开发</a>
+</li>
+            
+<li>
+    <a href="../jindotools/jindodistcp_hdfs_to_oss/" class="dropdown-item">从 HDFS 迁移到 OSS 上</a>
+</li>
+            
+<li>
+    <a href="../jindotools/jindodistcp_s3_to_oss/" class="dropdown-item">从 S3 迁移到 OSS 上</a>
+</li>
+            
+<li>
+    <a href="../jindotools/jindodistcp_faq/" class="dropdown-item">常见问题</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoTable</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindotools/jindotable_moveto/" class="dropdown-item">使用 JindoTable 将 Hive 数据分区归档和分层到OSS</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">多语言开发</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindosdk/hadoop/jindosdk_ide_hadoop/" class="dropdown-item">Java</a>
+</li>
+            
+<li>
+    <a href="../jindosdk/python/pyjindo_quickstart/" class="dropdown-item">Python</a>
+</li>
+            
+<li>
+    <a href="../jindosdk/golang/jindosdk_golang_quickstart/" class="dropdown-item">Golang</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">下载安装 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../jindosdk/jindosdk_download/" class="dropdown-item">JindoSDK 下载</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">安装部署</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindosdk/jindosdk_deployment_hadoop/" class="dropdown-item">Hadoop 环境完整部署</a>
+</li>
+            
+<li>
+    <a href="../jindosdk/jindosdk_deployment_lite_hadoop/" class="dropdown-item">Hadoop 环境仅部署 Jar 包</a>
+</li>
+            
+<li>
+    <a href="../jindosdk/jindosdk_deployment_ai/" class="dropdown-item">AI 场景部署</a>
+</li>
+            
+<li>
+    <a href="../jindosdk/jindosdk_deployment_multi_platform/" class="dropdown-item">多平台部署</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">配置方式</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindosdk/jindosdk_configuration/" class="dropdown-item">配置</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">EMR 集群升级 JindoSDK</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../upgrade/emr_upgrade_smartdata/" class="dropdown-item">EMR-5.5.0/EMR-3.39.0 以前版本（旧版控制台）</a>
+</li>
+            
+<li>
+    <a href="../upgrade/emr_upgrade_jindosdk/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上版本（旧版控制台）</a>
+</li>
+            
+<li>
+    <a href="../upgrade/emr2_upgrade_jindosdk/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上x86版本（新版控制台）</a>
+</li>
+            
+<li>
+    <a href="../upgrade/emr2_upgrade_jindosdk_arm/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上arm版本（新版控制台）</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">EMR 集群升级 JindoData</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../upgrade/emr2_upgrade_jindofsx/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上x86版本（新版控制台）</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">EMR 集群升级 JindoCache</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../upgrade/emr2_upgrade_jindocache/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上x86版本（新版控制台）</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                            <li class="dropdown active">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">FAQ <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../faq/" class="dropdown-item">常见问题</a>
+</li>
+                                    
+<li>
+    <a href="./" class="dropdown-item active">历史版本</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">最佳实践</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindosdk/jindosdk_memory_best_practice/" class="dropdown-item">JindoSDk 通过 jemalloc 控制内存上涨最佳实践</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../faq/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../jindosdk/jindosdk_memory_best_practice/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-level="1"><a href="#jindosdk" class="nav-link">JindoSDK 版本记录</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-level="2"><a href="#610102026-12-31" class="nav-link">6.10.10，2026-12-31</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61092026-10-23" class="nav-link">6.10.9，2026-10-23</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61082026-08-21" class="nav-link">6.10.8，2026-08-21</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61072026-07-13" class="nav-link">6.10.7，2026-07-13</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61062026-05-26" class="nav-link">6.10.6，2026-05-26</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61052026-05-20" class="nav-link">6.10.5，2026-05-20</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61042026-02-06" class="nav-link">6.10.4，2026-02-06</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61032025-12-09" class="nav-link">6.10.3，2025-12-09</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61022025-10-09" class="nav-link">6.10.2，2025-10-09</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61012025-09-22" class="nav-link">6.10.1，2025-09-22</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#61002025-08-04" class="nav-link">6.10.0，2025-08-04</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6912025-06-04" class="nav-link">6.9.1，2025-06-04</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6902025-05-21" class="nav-link">6.9.0，2025-05-21</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6852025-04-29" class="nav-link">6.8.5，2025-04-29</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6832025-04-15" class="nav-link">6.8.3，2025-04-15</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6822025-03-24" class="nav-link">6.8.2，2025-03-24</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6812025-03-06" class="nav-link">6.8.1，2025-03-06</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6802025-01-24" class="nav-link">6.8.0，2025-01-24</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6782024-12-30" class="nav-link">6.7.8，2024-12-30</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6772024-12-20" class="nav-link">6.7.7，2024-12-20</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6562024-12-12" class="nav-link">6.5.6，2024-12-12</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6552024-12-06" class="nav-link">6.5.5，2024-12-06</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6762024-11-27" class="nav-link">6.7.6，2024-11-27</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6752024-11-15" class="nav-link">6.7.5，2024-11-15</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6742024-11-08" class="nav-link">6.7.4，2024-11-08</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6732024-11-01" class="nav-link">6.7.3，2024-11-01</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6412024-10-23" class="nav-link">6.4.1，2024-10-23</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6722024-10-21" class="nav-link">6.7.2，2024-10-21</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6712024-10-15" class="nav-link">6.7.1，2024-10-15</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6702024-09-29" class="nav-link">6.7.0，2024-09-29</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6632024-09-14" class="nav-link">6.6.3，2024-09-14</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6622024-09-12" class="nav-link">6.6.2，2024-09-12</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6612024-09-03" class="nav-link">6.6.1，2024-09-03</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6602024-08-25" class="nav-link">6.6.0，2024-08-25</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6542024-08-20" class="nav-link">6.5.4，2024-08-20</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6532024-08-15" class="nav-link">6.5.3，2024-08-15</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6522024-08-12" class="nav-link">6.5.2，2024-08-12</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6512024-08-05" class="nav-link">6.5.1，2024-08-05</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6502024-07-12" class="nav-link">6.5.0，2024-07-12</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6352024-06-28" class="nav-link">6.3.5，2024-06-28</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6402024-05-16" class="nav-link">6.4.0，2024-05-16</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6172024-04-12" class="nav-link">6.1.7，2024-04-12</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6342024-04-11" class="nav-link">6.3.4，2024-04-11</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6332024-03-20" class="nav-link">6.3.3，2024-03-20</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6322024-02-26" class="nav-link">6.3.2，2024-02-26</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6312024-02-21" class="nav-link">6.3.1，2024-02-21</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6302024-01-31" class="nav-link">6.3.0，2024-01-31</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6162023-12-28" class="nav-link">6.1.6，2023-12-28</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6202023-12-22" class="nav-link">6.2.0，2023-12-22</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6152023-12-19" class="nav-link">6.1.5，2023-12-19</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6142023-12-14" class="nav-link">6.1.4，2023-12-14</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6132023-12-01" class="nav-link">6.1.3，2023-12-01</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6122023-11-21" class="nav-link">6.1.2，2023-11-21</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6112023-10-20" class="nav-link">6.1.1，2023-10-20</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6102023-09-28" class="nav-link">6.1.0，2023-09-28</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6012023-08-18" class="nav-link">6.0.1，2023-08-18</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#6002023-08-15" class="nav-link">6.0.0，2023-08-15</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="jindosdk">JindoSDK 版本记录<a class="headerlink" href="#jindosdk" title="Permanent link">§</a></h1>
+<h2 id="610102026-12-31">6.10.10，2026-12-31<a class="headerlink" href="#610102026-12-31" title="Permanent link">§</a></h2>
+<h3 id="_1">版本概要<a class="headerlink" href="#_1" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.10 正式版的功能</p>
+<h3 id="_2">介绍<a class="headerlink" href="#_2" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="../jindosdk/oss-maven/">6.10.10 的 Maven 仓库</a> 和 <a href="../jindosdk/jindosdk_download/">下载地址</a>。</li>
+<li>修复向量读读取 oss appendable 对象时可能导致 crash 的问题。</li>
+<li>支持 hadoop 3.4.x 版本。</li>
+<li>修复使用域名访问 jindoauth 时遇域名解析失败可能hang住的问题。</li>
+<li>修复使用 ECS 自定义角色名角色免密时的竞态问题。</li>
+<li>修复使用 JindoCache 读取文件时底层文件发生修改时的一些问题。</li>
+</ul>
+<h2 id="61092026-10-23">6.10.9，2026-10-23<a class="headerlink" href="#61092026-10-23" title="Permanent link">§</a></h2>
+<h3 id="_3">版本概要<a class="headerlink" href="#_3" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.9 正式版的功能</p>
+<h3 id="_4">介绍<a class="headerlink" href="#_4" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.9/oss-maven.md">6.10.9 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.9/jindodata_download.md">下载地址</a>。</li>
+<li>修复预读回调的生命周期</li>
+<li>修复 pyjindo write 接口 str 长度对齐</li>
+<li>支持配置 delegation token 更新频率</li>
+</ul>
+<h2 id="61082026-08-21">6.10.8，2026-08-21<a class="headerlink" href="#61082026-08-21" title="Permanent link">§</a></h2>
+<h3 id="_5">版本概要<a class="headerlink" href="#_5" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.8 正式版的功能</p>
+<h3 id="_6">介绍<a class="headerlink" href="#_6" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.8/oss-maven.md">6.10.8 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.8/jindodata_download.md">下载地址</a>。</li>
+<li>修复 hadoop 3.3.0-3.3.4版本的二进制兼容性。</li>
+<li>修复不合法配置值的错误处理逻辑。</li>
+<li>优化JindoFuse特殊路径下的posix语义兼容性。</li>
+</ul>
+<h2 id="61072026-07-13">6.10.7，2026-07-13<a class="headerlink" href="#61072026-07-13" title="Permanent link">§</a></h2>
+<h3 id="_7">版本概要<a class="headerlink" href="#_7" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.7 正式版的功能</p>
+<h3 id="_8">介绍<a class="headerlink" href="#_8" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.7/oss-maven.md">6.10.7 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.7/jindodata_download.md">下载地址</a>。</li>
+<li>支持 OSS 服务端加密。</li>
+<li>修改 OSS-HDFS 配置默认值。 <code>fs.oss.flush.merge.threshold.size</code> 默认为 0，即默认关闭合并小块。</li>
+<li>支持 bucket 级别 custom provider。</li>
+<li>新增配置 <code>fs.oss.list.iterative.first</code>，打开后，适合在扁平目录场景用 listIterative 代替 listDirectory，以节省内存。</li>
+<li>JindoCommitter 新增对 legacy hadoop 的兼容。</li>
+</ul>
+<h2 id="61062026-05-26">6.10.6，2026-05-26<a class="headerlink" href="#61062026-05-26" title="Permanent link">§</a></h2>
+<h3 id="_9">版本概要<a class="headerlink" href="#_9" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.6 正式版的功能</p>
+<h3 id="_10">介绍<a class="headerlink" href="#_10" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.6/oss-maven.md">6.10.6 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.6/jindodata_download.md">下载地址</a>。</li>
+<li>PyJindo 兼容在 Hadoop 环境中对 Kerberos + Ranger 的支持。</li>
+<li>支持 OSS-HDFS 解冻接口。</li>
+<li>优化 JindoDistCp 的性能。</li>
+<li>优化 Hadoop FileSystem close() 的实现，在 close() 时提前对在 FileSystem CACHE 中的对象解引用。</li>
+<li>JindoFuse 修复若干潜在问题。</li>
+</ul>
+<h2 id="61052026-05-20">6.10.5，2026-05-20<a class="headerlink" href="#61052026-05-20" title="Permanent link">§</a></h2>
+<h3 id="_11">版本概要<a class="headerlink" href="#_11" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.5 正式版的功能</p>
+<h3 id="_12">介绍<a class="headerlink" href="#_12" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.5/oss-maven.md">6.10.5 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.5/jindodata_download.md">下载地址</a>。</li>
+<li>JindoCache 支持 CallerContext。</li>
+<li>修复 JindoCache 高可用模式 Raft 启动卡住问题。</li>
+<li>修复 JindoCache RPC 失败重连问题。</li>
+<li>不再支持 macos x86 版本。</li>
+</ul>
+<h2 id="61042026-02-06">6.10.4，2026-02-06<a class="headerlink" href="#61042026-02-06" title="Permanent link">§</a></h2>
+<h3 id="_13">版本概要<a class="headerlink" href="#_13" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.4 正式版的功能</p>
+<h3 id="_14">介绍<a class="headerlink" href="#_14" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.4/oss-maven.md">6.10.4 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.4/jindodata_download.md">下载地址</a>。</li>
+<li>新增 CSDK 异步接口，支持 Lance 格式集成需要。</li>
+<li>支持 DLF Cache 集成使用。</li>
+<li>修复 OSS-HDFS 对 bucket 级 endpoint 配置支持。</li>
+<li>修复 JindoFuse 调用 readdir 接口的内存泄漏。</li>
+<li>修复 GoSDK 调用 GetFileInfo、ListDir、IO 接口的内存泄漏。</li>
+</ul>
+<h2 id="61032025-12-09">6.10.3，2025-12-09<a class="headerlink" href="#61032025-12-09" title="Permanent link">§</a></h2>
+<h3 id="_15">版本概要<a class="headerlink" href="#_15" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.3 正式版的功能</p>
+<h3 id="_16">介绍<a class="headerlink" href="#_16" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.3/oss-maven.md">6.10.3 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.3/jindodata_download.md">下载地址</a>。</li>
+<li>JindoFuse 支持只读挂载 <code>-oro_mount</code>。</li>
+<li>优化 Hadoop FileSystem close() 的实现，在 finalize 中统一释放 native 对象。</li>
+<li>优化 PyJindo 对 fsspec 接口的兼容性。</li>
+<li>修复 PyJindo 打开文件异常，如文件不存在时，会 crash 的问题。</li>
+<li>修复 JindoDistributedFileSystem 对 <code>void rename(final Path src, final Path dst, final Options.Rename... options)</code> 的支持。</li>
+<li>添加 iterative list 相关操作的日志。</li>
+</ul>
+<h2 id="61022025-10-09">6.10.2，2025-10-09<a class="headerlink" href="#61022025-10-09" title="Permanent link">§</a></h2>
+<h3 id="_17">版本概要<a class="headerlink" href="#_17" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.2 正式版的功能</p>
+<h3 id="_18">介绍<a class="headerlink" href="#_18" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.2/oss-maven.md">6.10.2 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.2/jindodata_download.md">下载地址</a>。</li>
+<li>Jindo CLI、JindoFs CLI、Jindo Lite 产出物 支持 windows 平台。</li>
+<li>JindoDistcp 优化任务规划效率。 </li>
+<li>JindoInputStream 透出 readBytes 接口。</li>
+<li>修复打开 Ranger 访问 OSS-HDFS 场景，getServerDefaults 函数卡顿问题。</li>
+</ul>
+<h2 id="61012025-09-22">6.10.1，2025-09-22<a class="headerlink" href="#61012025-09-22" title="Permanent link">§</a></h2>
+<h3 id="_19">版本概要<a class="headerlink" href="#_19" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.1 正式版的功能</p>
+<h3 id="_20">介绍<a class="headerlink" href="#_20" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.1/oss-maven.md">6.10.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.1/jindodata_download.md">下载地址</a>。</li>
+<li>升级 yalantinglibs 到 <a href="https://github.com/alibaba/yalantinglibs/tree/lts1.2.1">lts1.2.1</a>。修复初始化时，并发调用 summary 偶现 crash 问题。</li>
+<li>JindoSDK 支持 qos latency metrics。</li>
+<li>JindoFS CLI 修复对 <code>-count -q</code> 参数的支持。</li>
+</ul>
+<h2 id="61002025-08-04">6.10.0，2025-08-04<a class="headerlink" href="#61002025-08-04" title="Permanent link">§</a></h2>
+<h3 id="_21">版本概要<a class="headerlink" href="#_21" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.10.0 正式版的功能</p>
+<h3 id="_22">介绍<a class="headerlink" href="#_22" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.0/oss-maven.md">6.10.0 的 Maven 仓库</a> 和 <a href="jindosdk/https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.10.0/jindodata_download.md">下载地址</a>。</li>
+<li>支持 OSS-HDFS 元数据访问 Batch 接口：renameBatch、removeBatch（deleteBatch）、getFileInfoBatch（getFileStatusBatch）、getContentSummaryBatch、listDirectoryBatch，大幅提升小文件场景元数据访问性能。</li>
+<li>支持 listFiles(Path f, boolean recursive)。</li>
+<li>JindoDistributedFileSystem 支持 getServerDefaults(Path f)。</li>
+<li>JindoSDK 优化湖表场景默认预读长度，默认值从 16M 改为 64M。</li>
+<li>JindoCLI、Tensorflow Collector 使用 nextarch 实现。</li>
+<li>JindoSDK 优化 pread 日志，默认改成 debug。</li>
+<li>优化容器场景默认并发数，可以通过环境变量 <code>JINDO_DEFAULT_PROCS</code> 指定。</li>
+<li>优化了 JindoFileOutputCommitter。</li>
+<li>修复访问 OSS-HDFS 时，getServerDefaults 函数不需要鉴权。</li>
+<li>修复访问 OSS-HDFS 时，创建目录/文件时，对 umask 的支持。</li>
+<li>修复 libjindosdk_c.so 对一次性读大于 2G buffer 场景的支持。</li>
+</ul>
+<h2 id="6912025-06-04">6.9.1，2025-06-04<a class="headerlink" href="#6912025-06-04" title="Permanent link">§</a></h2>
+<h3 id="_23">版本概要<a class="headerlink" href="#_23" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.9.1 正式版的功能</p>
+<h3 id="_24">介绍<a class="headerlink" href="#_24" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.9.1/oss-maven.md">6.9.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.9.1/jindodata_download.md">下载地址</a>。</li>
+<li>JindoSDK 修复湖表格式预读策略，修复了<code>fs.oss.read.profile.enable=true</code>时在部分场景有性能回退的问题。</li>
+<li>JindoFuse 修复 OSS 场景多次 Append/Flush 不支持 2G 以上文件的问题。</li>
+<li>JindoSDK 优化 JindoInputStream 日志，可以指定 <code>log4j.logger.com.aliyun.jindodata.common.JindoInputStream</code> 等级以减少 readVectored 场景日志数量。</li>
+</ul>
+<h2 id="6902025-05-21">6.9.0，2025-05-21<a class="headerlink" href="#6902025-05-21" title="Permanent link">§</a></h2>
+<h3 id="_25">版本概要<a class="headerlink" href="#_25" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.9.0 正式版的功能</p>
+<h3 id="_26">介绍<a class="headerlink" href="#_26" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.9.0/oss-maven.md">6.9.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.9.0/jindodata_download.md">下载地址</a>。</li>
+<li>支持 <a href="https://issues.apache.org/jira/browse/HADOOP-15229">openFile()</a> 接口，支持指定 read policy（需 Hadoop 3.3.0+）。</li>
+<li>支持 <a href="https://issues.apache.org/jira/browse/HADOOP-18103">Vectored IO</a> 接口（需 Hadoop 3.3.6+）。 </li>
+<li>优化湖表格式预读策略，重 IO 读场景提升 30%（可以配置<code>fs.oss.read.profile.enable=false</code>关闭，回退老版本行为）。</li>
+<li>优化 OSS-HDFS append 合并策略，支持 ComposedBlock。 </li>
+<li>优化 OSS-HDFS InputStream 锁。</li>
+<li>优化 OSS 解冻接口，支持设置 OSS 解冻优先级。</li>
+<li>修复高并发写 OSS/OSS-HDFS close 偶现死锁问题。</li>
+<li>修复 OSS-HDFS 对特殊字符路径的支持，支持对路径做 url 编/解码。</li>
+<li>修复 JindoDistcp 若干问题，支持 <code>--syncSourceDelete</code>，详见<a href="../jindotools/jindodistcp_quickstart/">JindoDistCp 使用说明</a>。</li>
+<li>修复 JindoCache 若干问题。</li>
+<li>JindoFS CLI 使用 nextarch 实现。</li>
+</ul>
+<h2 id="6852025-04-29">6.8.5，2025-04-29<a class="headerlink" href="#6852025-04-29" title="Permanent link">§</a></h2>
+<h3 id="_27">版本概要<a class="headerlink" href="#_27" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.8.5 正式版的功能</p>
+<h3 id="_28">介绍<a class="headerlink" href="#_28" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.5/oss-maven.md">6.8.5 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.5/jindodata_download.md">下载地址</a>。</li>
+<li>修复接入 ranger 使用 root policy 访问 OSS-HDFS。 </li>
+<li>支持使用 auth method 访问 OSS-HDFS。</li>
+<li>JindoFS Cli 支持 recoverLease 命令。</li>
+<li>JindoCache 修复高并发初始化客户端可能导致的死锁。</li>
+<li>JindoFuse 支持 getattr 并发控制。</li>
+<li>JindoFuse 修复写时 rename。</li>
+<li>JindoFuse 修复对非法文件名的判断。</li>
+</ul>
+<h2 id="6832025-04-15">6.8.3，2025-04-15<a class="headerlink" href="#6832025-04-15" title="Permanent link">§</a></h2>
+<h3 id="_29">版本概要<a class="headerlink" href="#_29" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.8.3 正式版的功能</p>
+<h3 id="_30">介绍<a class="headerlink" href="#_30" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.3/oss-maven.md">6.8.3 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.3/jindodata_download.md">下载地址</a>。</li>
+<li>JindoSDK 新增配置 <code>fs.oss.list.fallback.iterative</code>，为 <code>true</code> 时，支持 listStatus 对大目录自动 fallback 到迭代访问。</li>
+<li>JindoSDK 新增 <a href="../jindosdk/golang/jindosdk_golang_quickstart/">Golang SDK 文档</a>，并支持迭代 list 接口。</li>
+<li>JindoSDK 访问 OSS 支持 authorization 插件。</li>
+<li>JindoFS CLI 优化 binary 大小。</li>
+</ul>
+<h2 id="6822025-03-24">6.8.2，2025-03-24<a class="headerlink" href="#6822025-03-24" title="Permanent link">§</a></h2>
+<h3 id="_31">版本概要<a class="headerlink" href="#_31" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.8.2 正式版的功能</p>
+<h3 id="_32">介绍<a class="headerlink" href="#_32" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.2/oss-maven.md">6.8.2 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.2/jindodata_download.md">下载地址</a>。</li>
+<li>JindoSDK 修复错误信息不准确的问题，正确返回请求超时 <code>Request timeout</code> 而不是 <code>Connection timed out</code>。</li>
+<li>JindoSDK 修复 append-close 优化打开时，异常关闭可能导致报错的问题。即 <code>fs.oss.append.threshold.size</code> 不为 <code>0</code> 时，可能导致 close 后再次 append 失败（默认配置不影响）。</li>
+<li>JindoSDK 修复 listStatusIterator 不支持 ListObjectV2。即配置 <code>fs.oss.list.type</code> 为 <code>2</code>，可能导致 listStatusIterator 死循环（默认配置不影响）。</li>
+<li>JindoSDK 修复访问 JindoCache 时偶现的 hang on 问题。</li>
+<li>JindoSDK 优化对 IO 请求超时配置的兼容性，默认为 <code>fs.oss.io.timeout.millisecond</code> 与 <code>fs.oss.timeout.millisecond</code> 两者的最大值。</li>
+<li>JindoSDK 新增配置 <code>fs.oss.read.use-pread</code> 以及 <code>fs.oss.pread.cache.enable</code>，以优化湖表场景读性能。</li>
+</ul>
+<h2 id="6812025-03-06">6.8.1，2025-03-06<a class="headerlink" href="#6812025-03-06" title="Permanent link">§</a></h2>
+<h3 id="_33">版本概要<a class="headerlink" href="#_33" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.8.1 正式版的功能</p>
+<h3 id="_34">介绍<a class="headerlink" href="#_34" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.1/oss-maven.md">6.8.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.1/jindodata_download.md">下载地址</a>。</li>
+<li>升级 yalantinglibs 到 <a href="https://github.com/alibaba/yalantinglibs/tree/lts1.0.2">lts1.0.2</a></li>
+<li>nextarch classifier 在 oss maven 仓库中将作为默认版本号发布。</li>
+<li>JindoSDK 修复对 summary metrics 的支持。</li>
+<li>JindoSDK 修复对 <code>fs.oss.upload.async.concurrency</code> 和 <code>fs.oss.upload.thread.concurrency</code> 的支持。 (该问题在 6.7.1 版本引入，可能在写较大文件时，并发过大，导致占用过多链接资源，引发 <code>Connection timed out</code>)。</li>
+<li>JindoCache 修复读时落缓存预读块不对齐，落缓存失败问题。</li>
+<li>JindoCache 修复客户端读相关metrics收集问题。</li>
+<li>JindoCache 支持OSS-HDFS UGI信息。</li>
+<li>JindoCache 支持客户端超时回退。</li>
+<li>JindoFuse 优化了元数据缓存占用，预计在海量小文件场景降低内存占用 50%。</li>
+</ul>
+<h2 id="6802025-01-24">6.8.0，2025-01-24<a class="headerlink" href="#6802025-01-24" title="Permanent link">§</a></h2>
+<h3 id="_35">版本概要<a class="headerlink" href="#_35" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.8.0 正式版的功能</p>
+<h3 id="_36">介绍<a class="headerlink" href="#_36" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.0/oss-maven.md">6.8.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.8.0/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 优化访问 OSS-HDFS 请求数，读场景元数据请求降低17%。</li>
+<li>nextarch classifier 优化 Java TimedBuffer 获取时间戳频率，降低 CPU 占用。</li>
+<li>nextarch classifier 优化 JindoMagicCommitter PendingSet 大小。</li>
+<li>nextarch classifier 优化预读算法。并新增配置，控制是否立即清除完全读取的预读内存。</li>
+<li>nextarch classifier 新增 metrics 若干，支持通过 java 接口获取 metrics。</li>
+<li>nextarch classifier 新增日志相关配置， 支持日志实例常驻。</li>
+<li>nextarch classifier 修复 OSS-HDFS 对 fs.jdo 前缀配置的支持。</li>
+<li>nextarch classifier 修复访问 jindocache 服务端兼容性问题。</li>
+<li>nextarch classifier 访问 OSS 设置 XAttr 时, 默认设置 x-oss-metadata-directive 为 REPLACE。</li>
+<li>JindoFuse 优化了访问 oss 场景的元数据请求数，支持以 attr_timeout 为时间间隔做元数据请求。</li>
+<li>JindoFuse 修复 jindo-fuse metrics 时间窗口。</li>
+</ul>
+<h2 id="6782024-12-30">6.7.8，2024-12-30<a class="headerlink" href="#6782024-12-30" title="Permanent link">§</a></h2>
+<h3 id="_37">版本概要<a class="headerlink" href="#_37" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.7.8 正式版的功能</p>
+<h3 id="_38">介绍<a class="headerlink" href="#_38" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.8/oss-maven.md">6.7.8 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.8/jindodata_download.md">下载地址</a>。</li>
+<li>升级 yalantinglibs 到 <a href="https://github.com/alibaba/yalantinglibs/tree/0.3.8.1">0.3.8.1</a></li>
+<li>nextarch classifer 优化了 Timed Buffer CPU 负载高的问题。</li>
+<li>nextarch classifer 优化了访问 OSS 时的删除策略，新增配置 <code>fs.oss.delete.quiet.enable</code>，默认为false，使用简单模式删除。简单模式说明，详见 OSS 文档<a href="https://help.aliyun.com/zh/oss/developer-reference/deletemultipleobjects">《调用 DeleteMultipleObjects 删除多个文件》</a>。</li>
+<li>nextarch classifer 修复了无法设置 legacy 预读算法的问题。</li>
+<li>nextarch classifer 修复了使用 S3 协议时，打开 <code>fs.s3.upload.sendfile.enable=true</code> 后可能引发爆栈的问题。</li>
+</ul>
+<h2 id="6772024-12-20">6.7.7，2024-12-20<a class="headerlink" href="#6772024-12-20" title="Permanent link">§</a></h2>
+<h3 id="_39">版本概要<a class="headerlink" href="#_39" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.7.7 正式版的功能</p>
+<h3 id="_40">介绍<a class="headerlink" href="#_40" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.7/oss-maven.md">6.7.7 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.7/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifer 修复 V4 签名缺陷。</li>
+</ul>
+<h2 id="6562024-12-12">6.5.6，2024-12-12<a class="headerlink" href="#6562024-12-12" title="Permanent link">§</a></h2>
+<h3 id="_41">版本概要<a class="headerlink" href="#_41" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.5.6 正式版的功能</p>
+<h3 id="_42">介绍<a class="headerlink" href="#_42" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.6/oss-maven.md">6.5.6 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.6/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifer 修复 JindoCommitter 访问 OSS-HDFS 未清理 task 残留的临时目录。</li>
+<li>nextarch classifier 修复 DLF 相关 CredentialProvider 使用 MagicCommitter 时的权限问题。</li>
+<li>nextarch classifier 修复 JindoCache 的若干问题。</li>
+<li>jindo-fuse 默认改为使用 nextarch 实现，并支持访问 DLF Volume。</li>
+</ul>
+<h2 id="6552024-12-06">6.5.5，2024-12-06<a class="headerlink" href="#6552024-12-06" title="Permanent link">§</a></h2>
+<h3 id="_43">版本概要<a class="headerlink" href="#_43" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.5.5 正式版的功能</p>
+<h3 id="_44">介绍<a class="headerlink" href="#_44" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.5/oss-maven.md">6.5.5 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.5/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 新增配置 <code>fs.oss.append.threshold.size</code> 和 <code>fs.oss.flush.merge.threshold.size</code>，优化频繁 Close-To-Append 或者 Flush 产生大量小块的问题，配置描述详见 <a href="../jindosdk/jindosdk_configuration/">客户端常用配置</a>。</li>
+<li>nextarch classifier 修复开启 Ranger 后持续写入一个 OSS-HDFS 文件超过 1 小时后，文件无法继续写入的问题。</li>
+<li>nextarch classifier 修复 AlreadyBeingCreatedException 引入的额外依赖问题。</li>
+<li>nextarch classifier 修复 hudi 读写 log 时，对 AlreadyBeingCreatedException 异常处理。</li>
+<li>nextarch classifier 修复在写 OSS-HDFS 场景 flush 后出现小块的问题。</li>
+<li>nextarch classifier 支持 JindoCommitter 打开 root policy 配置。</li>
+<li>nextarch classifier 修复 JindoCommitter 访问含特殊字符路径时无法识别的问题。</li>
+<li>nextarch classifier 修复 ECS 免密场景，偶现的 STS Token 失效更新时卡死的问题。</li>
+<li>nextarch classifier 修复 JindoCommitter 访问 OSS-HDFS 未清理 task 残留的临时目录。</li>
+<li>nextarch classifier 修复 OSS 对象存储，ListDirectory 返回结果的 Mtime 单位。</li>
+<li>nextarch classifier 优化 classloader 加载，在多个 classloader 加载 jindosdk 时的 so 残留问题，并且在配置了 <code>java.io.tmpdir</code> 时，默认解压至配置目录下。</li>
+<li>nextarch classifier 优化 distjob 框中，排除 log4j 相关依赖。</li>
+</ul>
+<h2 id="6762024-11-27">6.7.6，2024-11-27<a class="headerlink" href="#6762024-11-27" title="Permanent link">§</a></h2>
+<h3 id="_45">版本概要<a class="headerlink" href="#_45" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.7.6 正式版的功能</p>
+<h3 id="_46">介绍<a class="headerlink" href="#_46" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.6/oss-maven.md">6.7.6 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.6/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 新增配置 <code>fs.oss.append.threshold.size</code> 和 <code>fs.oss.flush.merge.threshold.size</code>，优化频繁 Close-To-Append 或者 Flush 产生大量小块的问题，配置描述详见 <a href="../jindosdk/jindosdk_configuration/">客户端常用配置</a>。</li>
+<li>jindo-fuse 支持访问 DLF Volume。</li>
+</ul>
+<h2 id="6752024-11-15">6.7.5，2024-11-15<a class="headerlink" href="#6752024-11-15" title="Permanent link">§</a></h2>
+<h3 id="_47">版本概要<a class="headerlink" href="#_47" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.7.5 正式版的功能</p>
+<h3 id="_48">介绍<a class="headerlink" href="#_48" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.5/oss-maven.md">6.7.5 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.5/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 修复 ECS 免密场景，偶现的 STS Token 失效更新时卡死的问题。</li>
+<li>nextarch classifier 支持 JindoCommitter 打开 root policy 配置。</li>
+<li>nextarch classifier 优化 metrics append 到文件时，目录不存在时自动创建。</li>
+<li>nextarch classifier 增加部分 metrics 指标。</li>
+</ul>
+<h2 id="6742024-11-08">6.7.4，2024-11-08<a class="headerlink" href="#6742024-11-08" title="Permanent link">§</a></h2>
+<h3 id="_49">版本概要<a class="headerlink" href="#_49" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.7.4 正式版的功能</p>
+<h3 id="_50">介绍<a class="headerlink" href="#_50" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.4/oss-maven.md">6.7.4 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.4/jindodata_download.md">下载地址</a>。</li>
+<li>升级 brpc 到 <a href="https://github.com/apache/brpc/releases/tag/1.11.0">1.11.0</a></li>
+<li>修复 libjindosdk_c.so 动态库时遇到的 pthread hook 依赖顺序问题。</li>
+<li>FlinkConnector 新增配置 <code>oss.serializer.read.auto.compatible=true</code>，修复从 3.x 版本写的 checkpoint recover 到 4.x/6.x 版本实现时遇到的兼容性问题。</li>
+<li>nextarch classifier 修复 AlreadyBeingCreatedException 引入的额外依赖问题。</li>
+<li>nextarch classifier 修复 JindoCommitter 访问含特殊字符路径时无法识别的问题。</li>
+<li>修复访问 JindoCache RDMA 模式，部分 RDMA 参数未生效的问题。</li>
+</ul>
+<h2 id="6732024-11-01">6.7.3，2024-11-01<a class="headerlink" href="#6732024-11-01" title="Permanent link">§</a></h2>
+<h3 id="_51">版本概要<a class="headerlink" href="#_51" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.7.3 正式版的功能</p>
+<h3 id="_52">介绍<a class="headerlink" href="#_52" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.3/oss-maven.md">6.7.3 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.3/jindodata_download.md">下载地址</a>。</li>
+<li>打包时带入 jindoauth plugin，支持升级 JindoSDK 后仍兼容老版本 EMR-Ranger，具体参见<a href="https://aliyun.github.io/alibabacloud-jindodata/upgrade/emr2_upgrade_jindosdk/#41-emr-ranger">升级文档</a>。</li>
+<li>nextarch classifier 修复 hudi 读写 log 时，对 AlreadyBeingCreatedException 异常处理。</li>
+<li>nextarch classifier 修复在使用 http 请求更新 STS 时，偶现卡住问题。</li>
+<li>nextarch classifier 修复开启 Ranger 后持续写入一个 OSS-HDFS 文件超过 1 小时后，文件无法继续写入的问题。</li>
+</ul>
+<h2 id="6412024-10-23">6.4.1，2024-10-23<a class="headerlink" href="#6412024-10-23" title="Permanent link">§</a></h2>
+<h3 id="_53">版本概要<a class="headerlink" href="#_53" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.4.1 正式版的功能</p>
+<h3 id="_54">介绍<a class="headerlink" href="#_54" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.4.1/oss-maven.md">6.4.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.4.1/jindodata_download.md">下载地址</a>。</li>
+<li>修复偶现 Signer V4 签名问题，将签名时间戳转换函数 localtime、gmtime 替换为 localtime_r、gmtime_r 避免并发问题。</li>
+<li>修复 libjindosdk_c.so 访问 OSS-HDFS 偶现 crash 问题，及重试失败问题。</li>
+<li>修复 hudi 读写 log 时，对 AlreadyBeingCreatedException 异常处理。</li>
+<li>修复 JindoOssFileSystem 的 Delegation Token Renew 机制。</li>
+<li>修复 JindoCommitter 访问 OSS-HDFS 未清理 task 残留的临时目录。</li>
+<li>提升 JindoSDK 对于低于 Hadoop 2.8.x 版本接口的兼容性，如 <code>CallerContext</code> 及 <code>FsServerDefaults</code>。</li>
+<li>优化 classloader 加载，在多个 classloader 加载 jindosdk 时的 so 残留问题，并且在配置了 <code>java.io.tmpdir</code> 时，默认解压至配置目录下。</li>
+</ul>
+<h2 id="6722024-10-21">6.7.2，2024-10-21<a class="headerlink" href="#6722024-10-21" title="Permanent link">§</a></h2>
+<h3 id="_55">版本概要<a class="headerlink" href="#_55" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.7.2 正式版的功能</p>
+<h3 id="_56">介绍<a class="headerlink" href="#_56" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.2/oss-maven.md">6.7.2 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.2/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 优化 metrics 统计信息。</li>
+<li>nextarch classifier 修复在写 OSS-HDFS 场景 flush 后出现小块的问题。</li>
+<li>nextarch classifier 修复后台 metrics 线程引发的偶现 crash 问题。</li>
+<li>Pyjindo 修复 6.7.x 版本报 <code>invalid pointer</code> 问题，6.7.0 及 6.7.1 版本可以通过配置环境变量 <code>JINDO_STAT_MEMORY=0</code> 绕过。</li>
+</ul>
+<h2 id="6712024-10-15">6.7.1，2024-10-15<a class="headerlink" href="#6712024-10-15" title="Permanent link">§</a></h2>
+<h3 id="_57">版本概要<a class="headerlink" href="#_57" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.7.1 正式版的功能</p>
+<h3 id="_58">介绍<a class="headerlink" href="#_58" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.1/oss-maven.md">6.7.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.1/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 优化默认并发下的写性能。</li>
+<li>修复 JindoCommitter 访问 OSS-HDFS 未清理 task 残留的临时目录。</li>
+<li>jindo-fuse 修复在 s3 scheme 上追加写的支持。</li>
+</ul>
+<h2 id="6702024-09-29">6.7.0，2024-09-29<a class="headerlink" href="#6702024-09-29" title="Permanent link">§</a></h2>
+<h3 id="_59">版本概要<a class="headerlink" href="#_59" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.7.0 正式版的功能</p>
+<h3 id="_60">介绍<a class="headerlink" href="#_60" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.0/oss-maven.md">6.7.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.7.0/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 支持统一管理内存，使用 <code>fs.jdo.memory.pool.size.max.mb</code> 配置最大使用内存，并支持内存实时使用 metrics。</li>
+<li>nextarch classifier 支持 io buffer 内存使用控制，使用 <code>fs.jdo.memory.io.buffer.size.max.ratio</code> 配置最大使用内存池的比例。</li>
+<li>nextarch classifier 支持 Golang SDK。</li>
+<li>nextarch classifier 支持 OSS 对象存储深冷归档。</li>
+<li>nextarch classifier 优化 pread 接口，内存零拷贝。</li>
+<li>nextarch classifier 优化 sendfile 在写小文件场景的使用。</li>
+<li>nextarch classifier 优化 metrics 框架，支持每次输出到单独文件，方便采集。</li>
+<li>nextarch classifier 优化 distjob 框中，排除 log4j 相关依赖。</li>
+<li>nextarch classifier 优化 classloader 加载，在多个 classloader 加载 jindosdk 时的 so 残留问题，并且在配置了 <code>java.io.tmpdir</code> 时，默认解压至配置目录下。</li>
+<li>nextarch classifier 修复 OSS-HDFS StoragePolicy 相关接口。</li>
+<li>nextarch classifier 修复 OSS 对象存储，ListDirectory 返回结果的 Mtime 单位。</li>
+<li>nextarch classifier 修复 JindoCommitter 在 Cleanup 阶段，不应抛出异常。</li>
+<li>nextarch classifier 修复 DLF 相关 CredentialProvider 使用 MagicCommitter 时的权限问题。</li>
+<li>nextarch classifier 修复 JindoCache 的若干问题。</li>
+</ul>
+<h2 id="6632024-09-14">6.6.3，2024-09-14<a class="headerlink" href="#6632024-09-14" title="Permanent link">§</a></h2>
+<h3 id="_61">版本概要<a class="headerlink" href="#_61" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.6.3 正式版的功能</p>
+<h3 id="_62">介绍<a class="headerlink" href="#_62" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.6.3/oss-maven.md">6.6.3 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.6.3/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 修复写场景小概率因 sendfile 出现错误未重试，导致文件 close 时报失败的情况。</li>
+</ul>
+<h2 id="6622024-09-12">6.6.2，2024-09-12<a class="headerlink" href="#6622024-09-12" title="Permanent link">§</a></h2>
+<h3 id="_63">版本概要<a class="headerlink" href="#_63" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.6.2 正式版的功能</p>
+<h3 id="_64">介绍<a class="headerlink" href="#_64" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.6.2/oss-maven.md">6.6.2 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.6.2/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 访问 OSS 支持深冷归档</li>
+<li>nextarch classifier 修复 DLF 相关 CredentialProvider 使用 MagicCommitter 时的权限问题。</li>
+</ul>
+<h2 id="6612024-09-03">6.6.1，2024-09-03<a class="headerlink" href="#6612024-09-03" title="Permanent link">§</a></h2>
+<h3 id="_65">版本概要<a class="headerlink" href="#_65" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.6.1 正式版的功能</p>
+<h3 id="_66">介绍<a class="headerlink" href="#_66" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.6.1/oss-maven.md">6.6.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.6.2/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 优化在多个 classloader 加载 jindosdk 时的 so 残留问题，并且在配置了 <code>java.io.tmpdir</code> 时，默认解压至配置目录下。</li>
+<li>nextarch classifier 修复访问 JindoCache 的若干问题。</li>
+<li>nextarch classifier 优化 metrics 框架。</li>
+</ul>
+<h2 id="6602024-08-25">6.6.0，2024-08-25<a class="headerlink" href="#6602024-08-25" title="Permanent link">§</a></h2>
+<h3 id="_67">版本概要<a class="headerlink" href="#_67" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.6.0 正式版的功能</p>
+<h3 id="_68">介绍<a class="headerlink" href="#_68" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.6.0/oss-maven.md">6.6.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.6.0/jindodata_download.md">下载地址</a>。</li>
+<li>nextarch classifier 优化 io 性能，使用协程异步化，相同配置下支持更高并发。写场景使用 sendfile 实现零拷贝优化，节省内存，并提升性能。</li>
+<li>nextarch classifier 支持单独指定 io 超时时间。</li>
+<li>nextarch classifier 支持 metrics 框架。</li>
+<li>修复 nextarch classifier 对 JindoCache 支持问题。</li>
+<li>jindo-fuse 默认改为使用 nextarch 实现。</li>
+</ul>
+<h2 id="6542024-08-20">6.5.4，2024-08-20<a class="headerlink" href="#6542024-08-20" title="Permanent link">§</a></h2>
+<h3 id="_69">版本概要<a class="headerlink" href="#_69" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.5.4 正式版的功能</p>
+<h3 id="_70">介绍<a class="headerlink" href="#_70" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.4/oss-maven.md">6.5.4 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.4/jindodata_download.md">下载地址</a>。</li>
+<li>优化 flink connector 依赖，对部分依赖进行 shade。</li>
+</ul>
+<h2 id="6532024-08-15">6.5.3，2024-08-15<a class="headerlink" href="#6532024-08-15" title="Permanent link">§</a></h2>
+<h3 id="_71">版本概要<a class="headerlink" href="#_71" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.5.3 正式版的功能</p>
+<h3 id="_72">介绍<a class="headerlink" href="#_72" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.3/oss-maven.md">6.5.3 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.3/jindodata_download.md">下载地址</a>。</li>
+<li>修复 JindoOssFileSystem 的 Delegation Token Renew 机制。</li>
+</ul>
+<h2 id="6522024-08-12">6.5.2，2024-08-12<a class="headerlink" href="#6522024-08-12" title="Permanent link">§</a></h2>
+<h3 id="_73">版本概要<a class="headerlink" href="#_73" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.5.2 正式版的功能</p>
+<h3 id="_74">介绍<a class="headerlink" href="#_74" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.2/oss-maven.md">6.5.2 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.2/jindodata_download.md">下载地址</a>。</li>
+<li>修复 getfacl 缺少 entries 问题。</li>
+</ul>
+<h2 id="6512024-08-05">6.5.1，2024-08-05<a class="headerlink" href="#6512024-08-05" title="Permanent link">§</a></h2>
+<h3 id="_75">版本概要<a class="headerlink" href="#_75" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.5.1 正式版的功能</p>
+<h3 id="_76">介绍<a class="headerlink" href="#_76" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.1/oss-maven.md">6.5.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.1/jindodata_download.md">下载地址</a>。</li>
+<li>提升 JindoSDK 对于低于 Hadoop 2.8.x 版本接口的兼容性，如 <code>CallerContext</code> 及 <code>FsServerDefaults</code>。</li>
+<li>优化 JindoCommitter 性能。</li>
+<li>优化内存不足时的预读算法，回收不使用的内存。</li>
+<li>优化 plugin 加载方式，<code>fs.jdo.plugin.dir</code>支持以多路径加载，如<code>/dir1,/dir2</code></li>
+<li>修复 list 对象存储时，路径中带有<code>//</code>，可能会list出自身的问题</li>
+<li>修复 jindo-dependence-shaded.jar 安全性问题，去除 log4j 及 apache commons text 依赖</li>
+<li>修复 nextarch classifier 跑 <a href="https://github.com/apache/hadoop/blob/trunk/hadoop-tools/hadoop-compat-bench/src/site/markdown/HdfsCompatBench.md">hadoop-compat-bench</a> 若干问题。</li>
+<li>修复 nextarch classifier 对 RootPolicy 支持问题。</li>
+</ul>
+<h2 id="6502024-07-12">6.5.0，2024-07-12<a class="headerlink" href="#6502024-07-12" title="Permanent link">§</a></h2>
+<h3 id="_77">版本概要<a class="headerlink" href="#_77" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.5.0 正式版的功能</p>
+<h3 id="_78">介绍<a class="headerlink" href="#_78" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.0/oss-maven.md">6.5.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.5.0/jindodata_download.md">下载地址</a>。</li>
+<li>修复偶现 Signer V4 签名问题，将签名时间戳转换函数 localtime、gmtime 替换为 localtime_r、gmtime_r 避免并发问题。</li>
+<li>修复偶现预读算法 hang on 问题，避免预读单例模块多次初始化（影响 6.2.0+ 版本）</li>
+<li>修复 libjindosdk_c.so 访问 OSS-HDFS 偶现 crash 问题，及重试失败问题。</li>
+<li>jindo-core.jar nextarch classifer 支持新版内核。</li>
+<li>优化内存不足时的预读算法，防止内存过度抢占。</li>
+<li>commiter 支持 setXAttr。</li>
+</ul>
+<h2 id="6352024-06-28">6.3.5，2024-06-28<a class="headerlink" href="#6352024-06-28" title="Permanent link">§</a></h2>
+<h3 id="_79">版本概要<a class="headerlink" href="#_79" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.3.5 正式版的功能</p>
+<h3 id="_80">介绍<a class="headerlink" href="#_80" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.5/oss-maven.md">6.3.5 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.5/jindodata_download.md">下载地址</a>。</li>
+<li>修复偶现 Signer V4 签名问题，将签名时间戳转换函数 localtime、gmtime 替换为 localtime_r、gmtime_r 避免并发问题。</li>
+<li>修复 libjindosdk_c.so 访问 OSS-HDFS 偶现 crash 问题，及重试失败问题。</li>
+</ul>
+<h2 id="6402024-05-16">6.4.0，2024-05-16<a class="headerlink" href="#6402024-05-16" title="Permanent link">§</a></h2>
+<h3 id="_81">版本概要<a class="headerlink" href="#_81" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.4.0 正式版的功能</p>
+<h3 id="_82">介绍<a class="headerlink" href="#_82" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.4.0/oss-maven.md">6.4.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.4.0/jindodata_download.md">下载地址</a>。</li>
+<li>JindoSDK 支持 CallerContext。</li>
+<li>JindoSDK 支持写时 flush。</li>
+<li>修复 concat 问题。</li>
+<li>支持 RDMA 访问 JindoCache。</li>
+<li>优化了读 AppendObject 对象的性能。</li>
+</ul>
+<h2 id="6172024-04-12">6.1.7，2024-04-12<a class="headerlink" href="#6172024-04-12" title="Permanent link">§</a></h2>
+<h3 id="_83">版本概要<a class="headerlink" href="#_83" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.1.7 正式版的功能</p>
+<h3 id="_84">介绍<a class="headerlink" href="#_84" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.7/oss-maven.md">6.1.7 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.7/jindodata_download.md">下载地址</a>。</li>
+<li>修复若干问题</li>
+<li>JindoSDK 支持 JindoCache + JindoAuth 访问 DLF。</li>
+</ul>
+<h2 id="6342024-04-11">6.3.4，2024-04-11<a class="headerlink" href="#6342024-04-11" title="Permanent link">§</a></h2>
+<h3 id="_85">版本概要<a class="headerlink" href="#_85" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.3.4 正式版的功能</p>
+<h3 id="_86">介绍<a class="headerlink" href="#_86" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="../jindosdk/oss-maven/">6.3.4 的 Maven 仓库</a> 和 <a href="../jindosdk/jindosdk_download/">下载地址</a>。</li>
+<li>JindoFuse 支持指定 metrics_ip、metrics_port 指定 promethues 监听 ip 和 端口。</li>
+<li>修复 JindoOssFileSystem 的 Delegation Token Renew 机制。</li>
+<li>修复 <code>fs.accessPolicies.discovery</code> 末尾不带 <code>/</code> 时，getTrashRoot 为空报错（仅影响 6.3.3 版本）。</li>
+<li>修复 listLocatedStatus 不支持 ListObjectV2。即配置 <code>fs.oss.list.type</code> 为 <code>2</code>，可能导致 listLocatedStatus 死循环（默认配置不影响）。</li>
+</ul>
+<h2 id="6332024-03-20">6.3.3，2024-03-20<a class="headerlink" href="#6332024-03-20" title="Permanent link">§</a></h2>
+<h3 id="_87">版本概要<a class="headerlink" href="#_87" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.3.3 正式版的功能</p>
+<h3 id="_88">介绍<a class="headerlink" href="#_88" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.3/oss-maven.md">6.3.3 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.3/jindodata_download.md">下载地址</a></li>
+<li>修复 JindoFuse 创建 symlink 逻辑，支持 csi plugin 场景使用</li>
+<li>支持通过设置的反向代理访问对象存储</li>
+</ul>
+<h2 id="6322024-02-26">6.3.2，2024-02-26<a class="headerlink" href="#6322024-02-26" title="Permanent link">§</a></h2>
+<h3 id="_89">版本概要<a class="headerlink" href="#_89" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.3.2 正式版的功能</p>
+<h3 id="_90">介绍<a class="headerlink" href="#_90" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.2/oss-maven.md">6.3.2 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.2/jindodata_download.md">下载地址</a></li>
+<li>修复 JindoFuse 读取 symlink 逻辑，symlink target 改为相对路径以支持 csi plugin</li>
+<li>修复 JindoCache 对 fs.oss.signer.version 的支持</li>
+<li>修复 jindo CLI 参数 -version</li>
+</ul>
+<h2 id="6312024-02-21">6.3.1，2024-02-21<a class="headerlink" href="#6312024-02-21" title="Permanent link">§</a></h2>
+<h3 id="_91">版本概要<a class="headerlink" href="#_91" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.3.1 正式版的功能</p>
+<h3 id="_92">介绍<a class="headerlink" href="#_92" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.1/oss-maven.md">6.3.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.1/jindodata_download.md">下载地址</a></li>
+<li>修复在 OSS-HDFS 文件上进行反向 seek 导致预读失效的问题</li>
+<li>修复在由随机写产生的 OSS-HDFS 文件上 pread 预读错误的问题</li>
+<li>修复 getRealPath 接口</li>
+<li>Root Policy 路径改写支持根据子路径区分的一对多替换</li>
+</ul>
+<h2 id="6302024-01-31">6.3.0，2024-01-31<a class="headerlink" href="#6302024-01-31" title="Permanent link">§</a></h2>
+<h3 id="_93">版本概要<a class="headerlink" href="#_93" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.3.0 正式版的功能</p>
+<h3 id="_94">介绍<a class="headerlink" href="#_94" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.0/oss-maven.md">6.3.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.3.0/jindodata_download.md">下载地址</a></li>
+<li>支持使用 V4 签名访问 OSS/OSS-HDFS</li>
+<li>提供 Python SDK，支持访问 OSS 和 OSS-HDFS</li>
+<li>修复 Jindo 命令行删除 OSS-HDFS 目录时发起过多请求的问题</li>
+<li>JindoTable 分层存储工具支持归档数据直接转冷归档</li>
+<li>JindoTable MoveTo 工具支持 Iceberg 表整体迁移</li>
+<li>修复 JindoFuse 读取 symlink 失败</li>
+</ul>
+<h2 id="6162023-12-28">6.1.6，2023-12-28<a class="headerlink" href="#6162023-12-28" title="Permanent link">§</a></h2>
+<h3 id="_95">版本概要<a class="headerlink" href="#_95" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.1.6 正式版的功能</p>
+<h3 id="_96">介绍<a class="headerlink" href="#_96" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.6/oss-maven.md">6.1.6 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.6/jindodata_download.md">下载地址</a></li>
+<li>支持使用 V4 签名访问 OSS/OSS-HDFS</li>
+</ul>
+<h2 id="6202023-12-22">6.2.0，2023-12-22<a class="headerlink" href="#6202023-12-22" title="Permanent link">§</a></h2>
+<h3 id="_97">版本概要<a class="headerlink" href="#_97" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.2.0 正式版的功能</p>
+<h3 id="_98">介绍<a class="headerlink" href="#_98" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.2.0/oss-maven.md">6.2.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.2.0/jindodata_download.md">下载地址</a></li>
+<li>新增支持异步的 CSDK <code>libjindosdk_c.so</code>，老版本 <code>libjindo-csdk.so</code> 逐渐弃用。</li>
+<li>修复路径合法性检查，支持带 <code>*</code> 的路径</li>
+<li>优化 JindoFuse 访问 oss 时有非法名称的路径时的报错信息</li>
+<li>Jindo 命令行支持 OSS-HDFS setStoragePolicy 解冻相关策略</li>
+<li>采用新的预读算法，顺序读大文件的性能提高<blockquote>
+<p>新预读算法可配置参数如下
+- <code>fs.oss.read.readahead.prefetcher.version = default</code> 预读实现切换开关
+      &gt;   - 可选值：<code>legacy</code> 原预读算法, <code>default</code> 新预读算法
+- <code>fs.oss.read.readahead.prefetch.size.max = 268435456</code> 预读最大长度（单位：byte）</p>
+<p>新预读算法可能使用更多内存。若配置了新预读算法后发生性能下降，可能是由于内存池容量不足导致预读的块在被访问到之前就被提前逐出。为了避免该情况发生，可以考虑缩减最大预读长度，或允许预读使用更多内存。内存池配置相关参数如下
+- <code>fs.oss.memory.buffer.size.max.mb = 6144</code> 内存池总容量（单位：MB）
+- <code>fs.oss.memory.buffer.size.watermark = 0.3</code> 内存池用于预读的容量比例</p>
+</blockquote>
+</li>
+<li>修复 Hive 使用 LDAP + Kerberos + OSS-HDFS 时的认证问题</li>
+</ul>
+<h2 id="6152023-12-19">6.1.5，2023-12-19<a class="headerlink" href="#6152023-12-19" title="Permanent link">§</a></h2>
+<h3 id="_99">版本概要<a class="headerlink" href="#_99" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.1.5 正式版的功能</p>
+<h3 id="_100">介绍<a class="headerlink" href="#_100" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.5/oss-maven.md">6.1.5 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.5/jindodata_download.md">下载地址</a></li>
+<li>OSS-HDFS 读写 IO 优化</li>
+</ul>
+<h2 id="6142023-12-14">6.1.4，2023-12-14<a class="headerlink" href="#6142023-12-14" title="Permanent link">§</a></h2>
+<h3 id="_101">版本概要<a class="headerlink" href="#_101" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.1.4 正式版的功能</p>
+<h3 id="_102">介绍<a class="headerlink" href="#_102" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.4/oss-maven.md">6.1.4 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.4/jindodata_download.md">下载地址</a></li>
+<li>支持 HiveServer2 在 Kerberos &amp; LDAP 双认证场景下使用</li>
+<li>JindoSDK Java Jni 忽略 AddressSanitizer 误报</li>
+</ul>
+<h2 id="6132023-12-01">6.1.3，2023-12-01<a class="headerlink" href="#6132023-12-01" title="Permanent link">§</a></h2>
+<h3 id="_103">版本概要<a class="headerlink" href="#_103" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.1.3 正式版的功能</p>
+<h3 id="_104">介绍<a class="headerlink" href="#_104" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.3/oss-maven.md">6.1.3 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.3/jindodata_download.md">下载地址</a></li>
+<li>修复 <code>dls://</code> 前缀访问 jindofs 的若干问题。</li>
+</ul>
+<h2 id="6122023-11-21">6.1.2，2023-11-21<a class="headerlink" href="#6122023-11-21" title="Permanent link">§</a></h2>
+<h3 id="_105">版本概要<a class="headerlink" href="#_105" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.1.2 正式版的功能</p>
+<h3 id="_106">介绍<a class="headerlink" href="#_106" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.2/oss-maven.md">6.1.2 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.2/jindodata_download.md">下载地址</a></li>
+<li>通过配置 <code>fs.oss.list.type=2</code> 支持ListObjectV2，以避免访问开启了多版本bucket时的操作超时问题。</li>
+<li>支持使用 <code>dls://</code> 前缀访问 jindofs。</li>
+<li>修复读流 close 会卡住的问题。</li>
+<li>修复写流出现一次 write 失败后，后续 write 出现的 NPE 问题。</li>
+</ul>
+<h2 id="6112023-10-20">6.1.1，2023-10-20<a class="headerlink" href="#6112023-10-20" title="Permanent link">§</a></h2>
+<h3 id="_107">版本概要<a class="headerlink" href="#_107" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.1.1 正式版的功能</p>
+<h3 id="_108">介绍<a class="headerlink" href="#_108" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.1/oss-maven.md">6.1.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.1/jindodata_download.md">下载地址</a></li>
+<li>支持通过配置 fs.oss.legacy.version 为 3.8，兼容 JindoSDK 3.8.x 配置</li>
+</ul>
+<h2 id="6102023-09-28">6.1.0，2023-09-28<a class="headerlink" href="#6102023-09-28" title="Permanent link">§</a></h2>
+<h3 id="_109">版本概要<a class="headerlink" href="#_109" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.1.0 正式版的功能</p>
+<h3 id="_110">介绍<a class="headerlink" href="#_110" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.0/oss-maven.md">6.1.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.1.0/jindodata_download.md">下载地址</a></li>
+<li>JindoSDK 支持 FileSystem close 后仍支持使用读写流进行读写</li>
+</ul>
+<h2 id="6012023-08-18">6.0.1，2023-08-18<a class="headerlink" href="#6012023-08-18" title="Permanent link">§</a></h2>
+<h3 id="_111">版本概要<a class="headerlink" href="#_111" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.0.1 正式版的功能</p>
+<h3 id="_112">介绍<a class="headerlink" href="#_112" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.0.1/oss-maven.md">6.0.1 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.0.1/jindodata_download.md">下载地址</a></li>
+<li>JindoSDK 支持 isFileClosed 方法，用于判断访问 OSS-HDFS 的读写流是否已关闭。</li>
+<li>JindoSDK 对 flush 降频做了优化，在降频配置生效时，对第一次有数据的flush操作保证执行，防止flush出一个空文件。降频配置，可参考<a href="../jindosdk/flume/jindosdk_on_flume/">Flume 使用 JindoSDK 写入 OSS</a></li>
+</ul>
+<h2 id="6002023-08-15">6.0.0，2023-08-15<a class="headerlink" href="#6002023-08-15" title="Permanent link">§</a></h2>
+<h3 id="_113">版本概要<a class="headerlink" href="#_113" title="Permanent link">§</a></h3>
+<p>发布 JindoSDK 6.0.0 正式版的功能</p>
+<h3 id="_114">介绍<a class="headerlink" href="#_114" title="Permanent link">§</a></h3>
+<ul>
+<li>JindoSDK 更新 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.0.0/oss-maven.md">6.0.0 的 Maven 仓库</a> 和 <a href="https://github.com/aliyun/alibabacloud-jindodata/blob/master/docs/user/6.x/6.0.0/jindodata_download.md">下载地址</a>，JindoSDK 合并 jindo-mapreduce (JindoCommitterFactory等) 到 jindo-sdk</li>
+<li>JindoSDK 新增若干修复，包含 flush 降频，优化 GC 回收，适配 OSS-HDFS 回收站等</li>
+<li>多平台支持 MACOS 和 主流 linux 场景，其中 CentOS 6, Ubuntu22, 阿里云倚天机型(ARM)，MacOS (Intel/M1) 需要使用特定的扩展包</li>
+<li>升级 g++ 编译器到 10.4，使用 c++20 标准</li>
+<li>支持 <a href="https://github.com/alibaba/yalantinglibs">yalangtinglibs</a> 访问 OSS/OSS-HDFS</li>
+</ul></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+                <p>Copyright &copy; 2024 AlibabaCloud</p>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/jquery-3.6.0.min.js"></script>
+        <script src="../js/bootstrap.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+        <script src="../js/version-select.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

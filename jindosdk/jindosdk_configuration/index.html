@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>配置 - AlibabaCloud JindoData</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
+        <link href="../../css/version-select.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">AlibabaCloud JindoData</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="navitem">
+                                <a href="../.." class="nav-link">首页</a>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">简介 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../oss/oss_introduction/" class="dropdown-item">OSS/OSS-HDFS 介绍</a>
+</li>
+                                    
+<li>
+    <a href="../../oss/oss_quickstart/" class="dropdown-item">OSS/OSS-HDFS 快速入门</a>
+</li>
+                                    
+<li>
+    <a href="../../oss/oss_ram_policy/" class="dropdown-item">OSS/OSS-HDFS RAM 配置</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">OSS-HDFS 功能介绍</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../oss/dls_trash_quickstart/" class="dropdown-item">OSS-HDFS 回收站</a>
+</li>
+            
+<li>
+    <a href="../../oss/dls_snapshot_quickstart/" class="dropdown-item">OSS-HDFS 快照</a>
+</li>
+            
+<li>
+    <a href="../../oss/dls_root_policy/" class="dropdown-item">OSS-HDFS 根路径改写</a>
+</li>
+            
+<li>
+    <a href="../../oss/dls_protected_directories/" class="dropdown-item">OSS-HDFS 受保护目录</a>
+</li>
+            
+<li>
+    <a href="../../oss/dls_dump_inventory_howto/" class="dropdown-item">OSS-HDFS 清单导出</a>
+</li>
+            
+<li>
+    <a href="../../oss/dls_checksum/" class="dropdown-item">OSS-HDFS 文件校验</a>
+</li>
+            
+<li>
+    <a href="../../oss/dls_atime/" class="dropdown-item">OSS-HDFS 文件访问时间戳</a>
+</li>
+            
+<li>
+    <a href="../../jindofs/jindofs_acls/" class="dropdown-item">OSS-HDFS 权限管理</a>
+</li>
+            
+<li>
+    <a href="../../jindofs/jindofs_archive_direct_read/" class="dropdown-item">OSS-HDFS 归档直读</a>
+</li>
+            
+<li>
+    <a href="../../jindofs/jindofs_storagepolicy_restore/" class="dropdown-item">OSS-HDFS 存储冷热分层</a>
+</li>
+            
+<li>
+    <a href="../../jindofs/jindofs_callerContext/" class="dropdown-item">OSS-HDFS 审计日志支持 CallerContext</a>
+</li>
+            
+<li>
+    <a href="../../jindofs/jindofs_protected_directories/" class="dropdown-item">OSS-HDFS 目录保护</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Hadoop 生态 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../jindosdk_quickstart/" class="dropdown-item">快速入门</a>
+</li>
+                                    
+<li>
+    <a href="../jindosdk_deployment_hadoop/" class="dropdown-item">安装部署</a>
+</li>
+                                    
+<li>
+    <a href="../hadoop/jindosdk_ide_hadoop/" class="dropdown-item">开发和使用</a>
+</li>
+                                    
+<li>
+    <a href="../../oss/usages/oss_hadoop_shell/" class="dropdown-item">HadoopShell</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">CredentialProvider</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindosdk_credential_provider/" class="dropdown-item">CredentialProvider 快速入门</a>
+</li>
+            
+<li>
+    <a href="../jindosdk_credential_provider_bucket/" class="dropdown-item">Bucket 级别配置 CredentialProvider</a>
+</li>
+    </ul>
+  </li>
+                                    
+<li>
+    <a href="../hive/jindosdk_on_hive/" class="dropdown-item">Hive</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">Spark</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../spark/jindosdk_on_spark/" class="dropdown-item">Spark 使用 JindoSDK 处理阿里云 OSS-HDFS 服务（JindoFS 服务）上的数据</a>
+</li>
+            
+<li>
+    <a href="../spark/jindosdk_ide_spark/" class="dropdown-item">Spark 使用 JindoSDK 在 IDE 开发调试</a>
+</li>
+    </ul>
+  </li>
+                                    
+<li>
+    <a href="../presto/jindosdk_on_presto/" class="dropdown-item">Presto</a>
+</li>
+                                    
+<li>
+    <a href="../hbase/jindosdk_on_hbase/" class="dropdown-item">Hbase</a>
+</li>
+                                    
+<li>
+    <a href="../flink/jindosdk_on_flink/" class="dropdown-item">Flink</a>
+</li>
+                                    
+<li>
+    <a href="../flume/jindosdk_on_flume/" class="dropdown-item">Flume</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">AI 生态 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../jindosdk_deployment_ai/" class="dropdown-item">安装部署</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">Fuse</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../jindofuse/jindofuse_quickstart/" class="dropdown-item">JindoFuse 快速入门</a>
+</li>
+            
+<li>
+    <a href="../../oss/usages/oss_posix/" class="dropdown-item">用 POSIX 命令访问 OSS/OSS-HDFS</a>
+</li>
+    </ul>
+  </li>
+                                    
+<li>
+    <a href="../python/pyjindo_quickstart/" class="dropdown-item">Python</a>
+</li>
+                                    
+<li>
+    <a href="../tensorflow/jindosdk_on_tensorflow/" class="dropdown-item">Tensorflow</a>
+</li>
+                                    
+<li>
+    <a href="../../fluid-jindoruntime/jindo_fluid_overview/" class="dropdown-item">Fluid JindoRuntime</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Jindo 工具 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoCli</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../oss/usages/oss_jindo_cli/" class="dropdown-item">JindoCli 快速入门</a>
+</li>
+            
+<li>
+    <a href="../jindosdk_cli_options/" class="dropdown-item">JindoCli 参数</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoFS Cli</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../jindofs/jindofs_client_tools/" class="dropdown-item">JindoFS Cli 快速入门</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoAuth</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../jindoauth/jindoauth_emr-next_kerberos/" class="dropdown-item">JindoAuth 快速入门</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoDistcp</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../jindotools/jindodistcp_quickstart/" class="dropdown-item">JindoDistcp 快速入门</a>
+</li>
+            
+<li>
+    <a href="../../jindotools/jindodistcp_api_quickstart/" class="dropdown-item">使用 JindoDistcp API 开发</a>
+</li>
+            
+<li>
+    <a href="../../jindotools/jindodistcp_hdfs_to_oss/" class="dropdown-item">从 HDFS 迁移到 OSS 上</a>
+</li>
+            
+<li>
+    <a href="../../jindotools/jindodistcp_s3_to_oss/" class="dropdown-item">从 S3 迁移到 OSS 上</a>
+</li>
+            
+<li>
+    <a href="../../jindotools/jindodistcp_faq/" class="dropdown-item">常见问题</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoTable</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../jindotools/jindotable_moveto/" class="dropdown-item">使用 JindoTable 将 Hive 数据分区归档和分层到OSS</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">多语言开发</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../hadoop/jindosdk_ide_hadoop/" class="dropdown-item">Java</a>
+</li>
+            
+<li>
+    <a href="../python/pyjindo_quickstart/" class="dropdown-item">Python</a>
+</li>
+            
+<li>
+    <a href="../golang/jindosdk_golang_quickstart/" class="dropdown-item">Golang</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                            <li class="dropdown active">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">下载安装 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../jindosdk_download/" class="dropdown-item">JindoSDK 下载</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">安装部署</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindosdk_deployment_hadoop/" class="dropdown-item">Hadoop 环境完整部署</a>
+</li>
+            
+<li>
+    <a href="../jindosdk_deployment_lite_hadoop/" class="dropdown-item">Hadoop 环境仅部署 Jar 包</a>
+</li>
+            
+<li>
+    <a href="../jindosdk_deployment_ai/" class="dropdown-item">AI 场景部署</a>
+</li>
+            
+<li>
+    <a href="../jindosdk_deployment_multi_platform/" class="dropdown-item">多平台部署</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">配置方式</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="./" class="dropdown-item active">配置</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">EMR 集群升级 JindoSDK</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../upgrade/emr_upgrade_smartdata/" class="dropdown-item">EMR-5.5.0/EMR-3.39.0 以前版本（旧版控制台）</a>
+</li>
+            
+<li>
+    <a href="../../upgrade/emr_upgrade_jindosdk/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上版本（旧版控制台）</a>
+</li>
+            
+<li>
+    <a href="../../upgrade/emr2_upgrade_jindosdk/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上x86版本（新版控制台）</a>
+</li>
+            
+<li>
+    <a href="../../upgrade/emr2_upgrade_jindosdk_arm/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上arm版本（新版控制台）</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">EMR 集群升级 JindoData</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../upgrade/emr2_upgrade_jindofsx/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上x86版本（新版控制台）</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">EMR 集群升级 JindoCache</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../upgrade/emr2_upgrade_jindocache/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上x86版本（新版控制台）</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">FAQ <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../faq/" class="dropdown-item">常见问题</a>
+</li>
+                                    
+<li>
+    <a href="../../releases/" class="dropdown-item">历史版本</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">最佳实践</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../jindosdk_memory_best_practice/" class="dropdown-item">JindoSDk 通过 jemalloc 控制内存上涨最佳实践</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../jindosdk_deployment_multi_platform/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../../upgrade/emr_upgrade_smartdata/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-level="1"><a href="#ossoss-hdfs" class="nav-link">OSS/OSS-HDFS 客户端常用配置</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-level="2"><a href="#_1" class="nav-link">日志配置项</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#io" class="nav-link">I/O 相关配置项</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#_7" class="nav-link">内存相关配置项</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#metrics" class="nav-link">Metrics 相关配置项</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="ossoss-hdfs">OSS/OSS-HDFS 客户端常用配置<a class="headerlink" href="#ossoss-hdfs" title="Permanent link">§</a></h1>
+<h2 id="_1">日志配置项<a class="headerlink" href="#_1" title="Permanent link">§</a></h2>
+<table>
+<thead>
+<tr>
+<th>配置项</th>
+<th>类型</th>
+<th>默认值</th>
+<th>说明</th>
+<th>版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>logger.dir</td>
+<td>字符串</td>
+<td>/tmp/bigboot-log</td>
+<td>日志目录，不存在会创建，logger.consolelogger 和 logger.jnilogger 均为 false 时生效。</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>logger.sync</td>
+<td>布尔值</td>
+<td>false</td>
+<td>是否同步输出日志，false表示异步输出</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>logger.consolelogger</td>
+<td>布尔值</td>
+<td>false</td>
+<td>打印日志到终端</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>logger.jnilogger</td>
+<td>布尔值</td>
+<td>false</td>
+<td>打印日志到log4j</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>logger.level</td>
+<td>整型</td>
+<td>2</td>
+<td>关闭终端日志，使用文件日志时：日志等级&lt;=1，表示WARN；日志等级&gt;1，表示INFO。开启终端日志时，日志等级范围为0-6，分别表示：TRACE、DEBUG、INFO、WARN、ERROR、CRITICAL、OFF。</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>logger.verbose</td>
+<td>整型</td>
+<td>0</td>
+<td>输出大于等于该等级的VERBOSE日志，等级范围为0-99，0表示不输出</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>logger.cleaner.enable</td>
+<td>布尔值</td>
+<td>false</td>
+<td>是否开启日志清理</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>logger.single.instance.enable</td>
+<td>布尔值</td>
+<td>false</td>
+<td>是否开启日志单实例，仅适用与常驻进程场景，多 classloader 场景不建议开启。</td>
+<td>6.7.8+</td>
+</tr>
+</tbody>
+</table>
+<h3 id="java-sdk-log4jproperties">Java SDK 设置 log4j.properties<a class="headerlink" href="#java-sdk-log4jproperties" title="Permanent link">§</a></h3>
+<pre><code>log4j.logger.com.aliyun.jindodata=INFO
+log4j.logger.com.aliyun.jindodata.common.FsStats=INFO
+</code></pre>
+<h2 id="io">I/O 相关配置项<a class="headerlink" href="#io" title="Permanent link">§</a></h2>
+<h3 id="io_1">I/O 场景通用配置项<a class="headerlink" href="#io_1" title="Permanent link">§</a></h3>
+<table>
+<thead>
+<tr>
+<th>配置项</th>
+<th>类型</th>
+<th>默认值</th>
+<th>说明</th>
+<th>版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fs.oss.tmp.data.dirs</td>
+<td>字符串</td>
+<td>/tmp/</td>
+<td>客户端写入时的临时文件目录，可配置多个（逗号隔开），会轮流写入，多用户环境需配置可读写权限</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.tmp.data.cleaner.enable</td>
+<td>布尔值</td>
+<td>true</td>
+<td>临时文件自清理服务</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.retry.count</td>
+<td>整型</td>
+<td>5</td>
+<td>访问 OSS/OSS-HDFS 失败重试次数</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.retry.interval.millisecond</td>
+<td>整型</td>
+<td>500</td>
+<td>访问 OSS/OSS-HDFS 失败重试间隔（毫秒）</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.timeout.millisecond</td>
+<td>整型</td>
+<td>30000</td>
+<td>请求 OSS/OSS-HDFS 超时时间（毫秒）</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.connection.timeout.millisecond</td>
+<td>整型</td>
+<td>3000</td>
+<td>连接 OSS/OSS-HDFS 超时时间（毫秒）</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.max.connections.per.host</td>
+<td>整型</td>
+<td>100</td>
+<td>连接 OSS/OSS-HDFS 的连接池对每个host的最大连接数（超过阈值外的连接会使用短连接）</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.signer.version</td>
+<td>整型</td>
+<td>0</td>
+<td>签名算法版本，可选值[0，1，4]。推荐使用0，表示默认算法版本，6.3.0版本之后默认使用 V4 签名算法提高访问 OSS/OSS-HDFS，若特殊场景希望指定签名算法版本，请指定 1 或 4。</td>
+<td>6.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.io.timeout.millisecond</td>
+<td>整型</td>
+<td>90000</td>
+<td>请求 OSS/OSS-HDFS 读写操作超时时间（毫秒）</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.async.executor.number</td>
+<td>整型</td>
+<td>cpu核数</td>
+<td>进程内 OSS/OSS-HDFS 异步io线程数</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.list.fallback.iterative</td>
+<td>布尔值</td>
+<td>false</td>
+<td>打开后，listStatus 对于大目录 list 自动 fallback 到迭代实现。</td>
+<td>6.8.3+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.list.iterative.first</td>
+<td>布尔值</td>
+<td>false</td>
+<td>打开后，listStatus 默认走迭代实现。</td>
+<td>6.10.7+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.server-side-encryption</td>
+<td>字符串</td>
+<td>''</td>
+<td>示例值，AES256。也兼容 hadoop 社区风格的 <code>fs.oss.server-side-encryption-algorithm</code>，具体说明参见 <a href="https://help.aliyun.com/zh/oss/developer-reference/putobject?spm=a2c4g.11186623.help-menu-31815.d_1_0_5_0_0.6b0f71551eDUaC">x-oss-server-side-encryption</a>。</td>
+<td>6.10.7+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.server-side-data-encryption</td>
+<td>字符串</td>
+<td>''</td>
+<td>示例值，SM4。具体说明参见 <a href="https://help.aliyun.com/zh/oss/developer-reference/putobject?spm=a2c4g.11186623.help-menu-31815.d_1_0_5_0_0.6b0f71551eDUaC">x-oss-server-side-data-encryption</a>。</td>
+<td>6.10.7+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.server-side-encryption-key-id</td>
+<td>字符串</td>
+<td>''</td>
+<td>示例值，9468da86-3509-4f8d-a61e-6eab1eac****。也兼容 hadoop 社区风格的<code>server-side-encryption.key</code>。具体说明参见 <a href="https://help.aliyun.com/zh/oss/developer-reference/putobject?spm=a2c4g.11186623.help-menu-31815.d_1_0_5_0_0.6b0f71551eDUaC">x-oss-server-side-encryption-key-id</a>。</td>
+<td>6.10.7+ nextarch</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_2">写场景相关配置项<a class="headerlink" href="#_2" title="Permanent link">§</a></h3>
+<table>
+<thead>
+<tr>
+<th>配置项</th>
+<th>类型</th>
+<th>默认值</th>
+<th>说明</th>
+<th>版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fs.oss.upload.thread.concurrency</td>
+<td>整型</td>
+<td>MAX(cpu核数,16)</td>
+<td>进程内 OSS/OSS-HDFS 并发上传线程数</td>
+<td>4.3.0+(deprecated)</td>
+</tr>
+<tr>
+<td>fs.oss.upload.queue.size</td>
+<td>整型</td>
+<td>MAX(cpu核数,16)</td>
+<td>进程内 OSS/OSS-HDFS 并发上传任务队列大小</td>
+<td>4.3.0+(deprecated)</td>
+</tr>
+<tr>
+<td>fs.oss.upload.max.pending.tasks.per.stream</td>
+<td>整型</td>
+<td>10</td>
+<td>单个文件 OSS/OSS-HDFS 最大并发上传任务数</td>
+<td>4.3.0+(deprecated)</td>
+</tr>
+<tr>
+<td>fs.oss.write.buffer.size</td>
+<td>整型</td>
+<td>1048576</td>
+<td>OSS/OSS-HDFS 写缓冲区大小（字节）</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.flush.interval.millisecond</td>
+<td>整型</td>
+<td>-1</td>
+<td>OSS/OSS-HDFS 刷新缓冲区间隔（毫秒），小于 0 时不生效</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.blocklet.size.mb</td>
+<td>整型</td>
+<td>8</td>
+<td>OSS 分块上传时的块大小（MB）由于分块数量最多为10000块，因此默认写入文件不能超过80GB。如果有个别文件超过80G，建议根据文件大小单独调大本配置，并同时调大请求 oss 的超时时间。如文件大小未知，或者远远超过80G（如超过160G），建议考虑使用 OSS-HDFS（无文件大小限制）</td>
+<td>4.5.2+</td>
+</tr>
+<tr>
+<td>fs.oss.checksum.crc64.enable</td>
+<td>布尔值</td>
+<td>true</td>
+<td>文件级别 crc64 完整性校验，目前对写OSS-HDFS性能有较大影响，性能优先场景可以考虑关闭。</td>
+<td>4.6.0+</td>
+</tr>
+<tr>
+<td>fs.oss.checksum.md5.enable</td>
+<td>布尔值</td>
+<td>false</td>
+<td>请求级别 md5 完整性校验</td>
+<td>4.6.0+</td>
+</tr>
+<tr>
+<td>fs.oss.upload.async.concurrency</td>
+<td>整型</td>
+<td>MAX(cpu核数,16)</td>
+<td>进程内 OSS/OSS-HDFS 异步上传并发数</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.array.block.enable</td>
+<td>布尔值</td>
+<td>false</td>
+<td>默认关闭。打开后。客户端写入优先使用内存 buffer，单个buffer大小与 <code>fs.oss.blocklet.size.mb</code> 对齐，若内存不足，则写入磁盘。不建议在写大文件（&gt;8M）场景使用，可能会造成内存不足。</td>
+<td>6.7.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.append.threshold.size</td>
+<td>整型</td>
+<td>0</td>
+<td>客户端 append 写入 OSS-HDFS 时会检查最后一个 block 是否小于<code>fs.oss.append.threshold.size</code>。若小于，则从最后一个 block 末尾追加写；否则新建一个 block 开始写。若上一个 block 是虚拟块，则新建块。</td>
+<td>6.7.8+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.flush.merge.threshold.size</td>
+<td>整型</td>
+<td>1048576</td>
+<td>打开后，OSS-HDFS 执行 flush 时虚拟块会合并小于<code>fs.oss.flush.merge.threshold.size</code>的 slice。</td>
+<td>6.7.8+ nextarch</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_3">读场景配置项<a class="headerlink" href="#_3" title="Permanent link">§</a></h3>
+<h4 id="_4">读场景通用配置项<a class="headerlink" href="#_4" title="Permanent link">§</a></h4>
+<table>
+<thead>
+<tr>
+<th>配置项</th>
+<th>类型</th>
+<th>默认值</th>
+<th>说明</th>
+<th>版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fs.oss.download.thread.concurrency</td>
+<td>整型</td>
+<td>MAX(cpu核数,16)</td>
+<td>进程内 OSS/OSS-HDFS 最大并发下载任务数</td>
+<td>4.3.0+(deprecated)</td>
+</tr>
+<tr>
+<td>fs.oss.download.async.concurrency</td>
+<td>整型</td>
+<td>MAX(cpu核数,16)</td>
+<td>进程内 OSS/OSS-HDFS 异步下载并发数</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_5">默认读场景配置项<a class="headerlink" href="#_5" title="Permanent link">§</a></h4>
+<table>
+<thead>
+<tr>
+<th>配置项</th>
+<th>类型</th>
+<th>默认值</th>
+<th>说明</th>
+<th>版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fs.oss.read.readahead.prefetcher.version</td>
+<td>字符串</td>
+<td>default</td>
+<td>可选值：<code>legacy</code> 原预读算法, <code>default</code> 新预读算法。新预读算法可能使用更多内存。若配置了新预读算法后发生性能下降，可能是由于内存池容量不足导致预读的块在被访问到之前就被提前逐出。为了避免该情况发生，可以考虑缩减最大预读长度，或允许预读使用更多内存。</td>
+<td>6.2.0+</td>
+</tr>
+<tr>
+<td>fs.oss.read.readahead.max.buffer.count</td>
+<td>整型</td>
+<td>48</td>
+<td>最大同时预读 OSS/OSS-HDFS 的 buffer 个数（legacy 预读算法）</td>
+<td>4.3.0+(deprecated)</td>
+</tr>
+<tr>
+<td>fs.oss.read.buffer.size</td>
+<td>整型</td>
+<td>1048576</td>
+<td>OSS/OSS-HDFS 读缓冲区大小（字节）（legacy 预读算法）</td>
+<td>4.3.0+(deprecated)</td>
+</tr>
+<tr>
+<td>fs.oss.read.position.buffer.size</td>
+<td>整型</td>
+<td>1048576</td>
+<td>OSS/OSS-HDFS 随机读缓冲区大小（字节），<code>fs.oss.read.readahead.pread.enable</code> 为 <code>false</code> 时，对应单次随机读请求最大字节数</td>
+<td>4.3.0+</td>
+</tr>
+<tr>
+<td>fs.oss.read.readahead.pread.enable</td>
+<td>布尔值</td>
+<td>false</td>
+<td>控制随机读接口是否开启预读</td>
+<td>6.2.0+</td>
+</tr>
+<tr>
+<td>fs.oss.read.readahead.prefetch.size.max</td>
+<td>整型</td>
+<td>268435456</td>
+<td>预读最大长度（单位：byte）</td>
+<td>6.2.0+</td>
+</tr>
+<tr>
+<td>fs.oss.read.readahead.download.block.size.min</td>
+<td>整型</td>
+<td>1048576</td>
+<td>预读单个请求最小长度（单位：byte）</td>
+<td>6.2.0+</td>
+</tr>
+<tr>
+<td>fs.oss.read.readahead.download.block.size.max</td>
+<td>整型</td>
+<td>4194304</td>
+<td>预读单个请求最大长度（单位：byte）</td>
+<td>6.2.0+</td>
+</tr>
+</tbody>
+</table>
+<h4 id="_6">湖表读场景相关配置项<a class="headerlink" href="#_6" title="Permanent link">§</a></h4>
+<p>判定为湖表文件的方式，有以下几种：</p>
+<ol>
+<li>
+<p>FileSystem 由 paimon/iceberg/hudi 创建。</p>
+</li>
+<li>
+<p>打开文件时，使用了 <a href="https://hadoop.apache.org/docs/r3.4.1/hadoop-project-dist/hadoop-common/filesystem/fsdatainputstreambuilder.html#Option:_fs.option.openfile.read.policy">openfile 方法（hadoop3.3.1+）</a>，并指定了文件类型是columnar/parquet/orc</p>
+</li>
+<li>
+<p>文件末尾是 <code>.parquet</code> 或者 <code>.orc</code></p>
+</li>
+<li>
+<p>fs.oss.read.profile.fallback.type 设置为 <code>columnar</code></p>
+</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>配置项</th>
+<th>类型</th>
+<th>默认值</th>
+<th>说明</th>
+<th>版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fs.oss.read.profile.enable</td>
+<td>布尔值</td>
+<td>true</td>
+<td>OSS/OSS-HDFS 在读取湖表格式文件时，默认开启针对湖表文件优化的预读算法。</td>
+<td>6.9.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.read.profile.columnar.position.buffer.size</td>
+<td>整型</td>
+<td>16777216</td>
+<td>OSS/OSS-HDFS 在读取湖表格式文件时，读缓冲区大小（字节）,<code>fs.oss.read.profile.columnar.readahead.pread.enable</code> 为 <code>false</code> 时，对应单次读请求最大字节数</td>
+<td>6.9.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.read.profile.columnar.readahead.pread.enable</td>
+<td>布尔值</td>
+<td>true</td>
+<td>控制湖表文件随机读接口是否开启预读</td>
+<td>6.9.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.read.profile.columnar.readahead.prefetch.size.max</td>
+<td>整型</td>
+<td>67108864</td>
+<td>湖表格式文件预读最大长度（单位：byte）</td>
+<td>6.9.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.read.profile.columnar.readahead.download.block.size.min</td>
+<td>整型</td>
+<td>1048576</td>
+<td>预读单个请求最小长度（单位：byte）</td>
+<td>6.9.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.read.profile.columnar.readahead.download.block.size.max</td>
+<td>整型</td>
+<td>1048576</td>
+<td>预读单个请求最大长度（单位：byte）</td>
+<td>6.9.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.vectored.read.min.seek.size</td>
+<td>整型</td>
+<td>16384</td>
+<td>OSS/OSS-HDFS 在 readVectored 操作期间，对多个 FileRange 合并的最小合理寻址范围（字节）。</td>
+<td>6.9.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.vectored.read.max.merged.size</td>
+<td>整型</td>
+<td>2097152</td>
+<td>OSS/OSS-HDFS 在 readVectored 操作期间，对多个 FileRange 合并的最大长度（字节），为 0 时不合并。</td>
+<td>6.9.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.read.profile.fallback.type</td>
+<td>字符串</td>
+<td>off</td>
+<td>默认关闭，如果设置为<code>columnar</code>，OSS/OSS-HDFS 在读取文件时，默认使用湖表预读。</td>
+<td>6.10.0+ nextarch</td>
+</tr>
+</tbody>
+</table>
+<h2 id="_7">内存相关配置项<a class="headerlink" href="#_7" title="Permanent link">§</a></h2>
+<table>
+<thead>
+<tr>
+<th>配置项</th>
+<th>类型</th>
+<th>默认值</th>
+<th>说明</th>
+<th>版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fs.oss.memory.buffer.size.max.mb</td>
+<td>整型</td>
+<td>6124</td>
+<td>内存池总容量（单位：MB）</td>
+<td>4.3.0+(deprecated)</td>
+</tr>
+<tr>
+<td>fs.oss.memory.buffer.size.watermark</td>
+<td>浮点型</td>
+<td>0.3</td>
+<td>内存池用于预读的容量比例</td>
+<td>4.3.0+(deprecated)</td>
+</tr>
+<tr>
+<td>fs.oss.memory.pool.size.max.mb</td>
+<td>整型</td>
+<td>6124</td>
+<td>内存池总容量（单位：MB）</td>
+<td>6.7.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.oss.memory.io.buffer.size.max.ratio</td>
+<td>浮点型</td>
+<td>0.8</td>
+<td>内存池最大用于IO buffer的容量比例</td>
+<td>6.7.0+ nextarch</td>
+</tr>
+</tbody>
+</table>
+<h2 id="metrics">Metrics 相关配置项<a class="headerlink" href="#metrics" title="Permanent link">§</a></h2>
+<table>
+<thead>
+<tr>
+<th>配置项</th>
+<th>类型</th>
+<th>默认值</th>
+<th>说明</th>
+<th>版本</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fs.jdo.metrics.level</td>
+<td>整型</td>
+<td>1</td>
+<td>mertrics 收集等级，0是不收集，1是静态metrics，2是包含 bucket 信息的动态 metrics，3包含所有 metrics</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.jdo.metrics.file.enable</td>
+<td>布尔值</td>
+<td>false</td>
+<td>控制是否输出 metrics 到文件</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.jdo.metrics.file.dir</td>
+<td>字符串</td>
+<td>/tmp/metrics</td>
+<td>输出 metrics 到文件的所在目录</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.jdo.metrics.file.pid.append.enable</td>
+<td>布尔值</td>
+<td>false</td>
+<td>控制输出 metrics 到文件的方式，true 代表以 pid 作为子目录，目录层级为(file_dir)/pid/jindosdk_(timestamp).metrics</td>
+<td>6.7.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.jdo.metrics.file.number</td>
+<td>整型</td>
+<td>16</td>
+<td>控制单个目录下最大文件的个数</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.jdo.metrics.interval.sec</td>
+<td>整型</td>
+<td>15</td>
+<td>输出 metrics 到文件的间隔时间，单位秒</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+<tr>
+<td>fs.jdo.metrics.file.clean.enable</td>
+<td>布尔值</td>
+<td>false</td>
+<td>控制是否自动清理输出 metrics 的文件, true 代表打开清理，默认24h清理一次</td>
+<td>6.6.0+ nextarch</td>
+</tr>
+</tbody>
+</table>
+<p>Credential Provider 相关配置，详见<a href="../jindosdk_credential_provider/">《配置 OSS/OSS-HDFS Credential Provider》</a></p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+                <p>Copyright &copy; 2024 AlibabaCloud</p>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/jquery-3.6.0.min.js"></script>
+        <script src="../../js/bootstrap.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../search/main.js"></script>
+        <script src="../../js/version-select.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        
+        
+        <link rel="shortcut icon" href="../../../img/favicon.ico">
+        <title>Golang - AlibabaCloud JindoData</title>
+        <link href="../../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../../css/font-awesome.min.css" rel="stylesheet">
+        <link href="../../../css/base.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css">
+        <link href="../../../css/version-select.css" rel="stylesheet">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../../..">AlibabaCloud JindoData</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbar-collapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="navitem">
+                                <a href="../../.." class="nav-link">首页</a>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">简介 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../../oss/oss_introduction/" class="dropdown-item">OSS/OSS-HDFS 介绍</a>
+</li>
+                                    
+<li>
+    <a href="../../../oss/oss_quickstart/" class="dropdown-item">OSS/OSS-HDFS 快速入门</a>
+</li>
+                                    
+<li>
+    <a href="../../../oss/oss_ram_policy/" class="dropdown-item">OSS/OSS-HDFS RAM 配置</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">OSS-HDFS 功能介绍</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../oss/dls_trash_quickstart/" class="dropdown-item">OSS-HDFS 回收站</a>
+</li>
+            
+<li>
+    <a href="../../../oss/dls_snapshot_quickstart/" class="dropdown-item">OSS-HDFS 快照</a>
+</li>
+            
+<li>
+    <a href="../../../oss/dls_root_policy/" class="dropdown-item">OSS-HDFS 根路径改写</a>
+</li>
+            
+<li>
+    <a href="../../../oss/dls_protected_directories/" class="dropdown-item">OSS-HDFS 受保护目录</a>
+</li>
+            
+<li>
+    <a href="../../../oss/dls_dump_inventory_howto/" class="dropdown-item">OSS-HDFS 清单导出</a>
+</li>
+            
+<li>
+    <a href="../../../oss/dls_checksum/" class="dropdown-item">OSS-HDFS 文件校验</a>
+</li>
+            
+<li>
+    <a href="../../../oss/dls_atime/" class="dropdown-item">OSS-HDFS 文件访问时间戳</a>
+</li>
+            
+<li>
+    <a href="../../../jindofs/jindofs_acls/" class="dropdown-item">OSS-HDFS 权限管理</a>
+</li>
+            
+<li>
+    <a href="../../../jindofs/jindofs_archive_direct_read/" class="dropdown-item">OSS-HDFS 归档直读</a>
+</li>
+            
+<li>
+    <a href="../../../jindofs/jindofs_storagepolicy_restore/" class="dropdown-item">OSS-HDFS 存储冷热分层</a>
+</li>
+            
+<li>
+    <a href="../../../jindofs/jindofs_callerContext/" class="dropdown-item">OSS-HDFS 审计日志支持 CallerContext</a>
+</li>
+            
+<li>
+    <a href="../../../jindofs/jindofs_protected_directories/" class="dropdown-item">OSS-HDFS 目录保护</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Hadoop 生态 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../jindosdk_quickstart/" class="dropdown-item">快速入门</a>
+</li>
+                                    
+<li>
+    <a href="../../jindosdk_deployment_hadoop/" class="dropdown-item">安装部署</a>
+</li>
+                                    
+<li>
+    <a href="../../hadoop/jindosdk_ide_hadoop/" class="dropdown-item">开发和使用</a>
+</li>
+                                    
+<li>
+    <a href="../../../oss/usages/oss_hadoop_shell/" class="dropdown-item">HadoopShell</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">CredentialProvider</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../jindosdk_credential_provider/" class="dropdown-item">CredentialProvider 快速入门</a>
+</li>
+            
+<li>
+    <a href="../../jindosdk_credential_provider_bucket/" class="dropdown-item">Bucket 级别配置 CredentialProvider</a>
+</li>
+    </ul>
+  </li>
+                                    
+<li>
+    <a href="../../hive/jindosdk_on_hive/" class="dropdown-item">Hive</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">Spark</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../spark/jindosdk_on_spark/" class="dropdown-item">Spark 使用 JindoSDK 处理阿里云 OSS-HDFS 服务（JindoFS 服务）上的数据</a>
+</li>
+            
+<li>
+    <a href="../../spark/jindosdk_ide_spark/" class="dropdown-item">Spark 使用 JindoSDK 在 IDE 开发调试</a>
+</li>
+    </ul>
+  </li>
+                                    
+<li>
+    <a href="../../presto/jindosdk_on_presto/" class="dropdown-item">Presto</a>
+</li>
+                                    
+<li>
+    <a href="../../hbase/jindosdk_on_hbase/" class="dropdown-item">Hbase</a>
+</li>
+                                    
+<li>
+    <a href="../../flink/jindosdk_on_flink/" class="dropdown-item">Flink</a>
+</li>
+                                    
+<li>
+    <a href="../../flume/jindosdk_on_flume/" class="dropdown-item">Flume</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">AI 生态 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../jindosdk_deployment_ai/" class="dropdown-item">安装部署</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">Fuse</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../jindofuse/jindofuse_quickstart/" class="dropdown-item">JindoFuse 快速入门</a>
+</li>
+            
+<li>
+    <a href="../../../oss/usages/oss_posix/" class="dropdown-item">用 POSIX 命令访问 OSS/OSS-HDFS</a>
+</li>
+    </ul>
+  </li>
+                                    
+<li>
+    <a href="../../python/pyjindo_quickstart/" class="dropdown-item">Python</a>
+</li>
+                                    
+<li>
+    <a href="../../tensorflow/jindosdk_on_tensorflow/" class="dropdown-item">Tensorflow</a>
+</li>
+                                    
+<li>
+    <a href="../../../fluid-jindoruntime/jindo_fluid_overview/" class="dropdown-item">Fluid JindoRuntime</a>
+</li>
+                                </ul>
+                            </li>
+                            <li class="dropdown active">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Jindo 工具 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoCli</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../oss/usages/oss_jindo_cli/" class="dropdown-item">JindoCli 快速入门</a>
+</li>
+            
+<li>
+    <a href="../../jindosdk_cli_options/" class="dropdown-item">JindoCli 参数</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoFS Cli</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../jindofs/jindofs_client_tools/" class="dropdown-item">JindoFS Cli 快速入门</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoAuth</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../jindoauth/jindoauth_emr-next_kerberos/" class="dropdown-item">JindoAuth 快速入门</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoDistcp</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../jindotools/jindodistcp_quickstart/" class="dropdown-item">JindoDistcp 快速入门</a>
+</li>
+            
+<li>
+    <a href="../../../jindotools/jindodistcp_api_quickstart/" class="dropdown-item">使用 JindoDistcp API 开发</a>
+</li>
+            
+<li>
+    <a href="../../../jindotools/jindodistcp_hdfs_to_oss/" class="dropdown-item">从 HDFS 迁移到 OSS 上</a>
+</li>
+            
+<li>
+    <a href="../../../jindotools/jindodistcp_s3_to_oss/" class="dropdown-item">从 S3 迁移到 OSS 上</a>
+</li>
+            
+<li>
+    <a href="../../../jindotools/jindodistcp_faq/" class="dropdown-item">常见问题</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">JindoTable</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../jindotools/jindotable_moveto/" class="dropdown-item">使用 JindoTable 将 Hive 数据分区归档和分层到OSS</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">多语言开发</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../hadoop/jindosdk_ide_hadoop/" class="dropdown-item">Java</a>
+</li>
+            
+<li>
+    <a href="../../python/pyjindo_quickstart/" class="dropdown-item">Python</a>
+</li>
+            
+<li>
+    <a href="./" class="dropdown-item active">Golang</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">下载安装 <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../jindosdk_download/" class="dropdown-item">JindoSDK 下载</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">安装部署</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../jindosdk_deployment_hadoop/" class="dropdown-item">Hadoop 环境完整部署</a>
+</li>
+            
+<li>
+    <a href="../../jindosdk_deployment_lite_hadoop/" class="dropdown-item">Hadoop 环境仅部署 Jar 包</a>
+</li>
+            
+<li>
+    <a href="../../jindosdk_deployment_ai/" class="dropdown-item">AI 场景部署</a>
+</li>
+            
+<li>
+    <a href="../../jindosdk_deployment_multi_platform/" class="dropdown-item">多平台部署</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">配置方式</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../jindosdk_configuration/" class="dropdown-item">配置</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">EMR 集群升级 JindoSDK</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../upgrade/emr_upgrade_smartdata/" class="dropdown-item">EMR-5.5.0/EMR-3.39.0 以前版本（旧版控制台）</a>
+</li>
+            
+<li>
+    <a href="../../../upgrade/emr_upgrade_jindosdk/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上版本（旧版控制台）</a>
+</li>
+            
+<li>
+    <a href="../../../upgrade/emr2_upgrade_jindosdk/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上x86版本（新版控制台）</a>
+</li>
+            
+<li>
+    <a href="../../../upgrade/emr2_upgrade_jindosdk_arm/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上arm版本（新版控制台）</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">EMR 集群升级 JindoData</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../upgrade/emr2_upgrade_jindofsx/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上x86版本（新版控制台）</a>
+</li>
+    </ul>
+  </li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">EMR 集群升级 JindoCache</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../../upgrade/emr2_upgrade_jindocache/" class="dropdown-item">EMR-5.6.0/EMR-3.40.0 及以上x86版本（新版控制台）</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                            <li class="dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">FAQ <b class="caret"></b></a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../../../faq/" class="dropdown-item">常见问题</a>
+</li>
+                                    
+<li>
+    <a href="../../../releases/" class="dropdown-item">历史版本</a>
+</li>
+                                    
+  <li class="dropdown-submenu">
+    <a href="#" class="dropdown-item">最佳实践</a>
+    <ul class="dropdown-menu">
+            
+<li>
+    <a href="../../jindosdk_memory_best_practice/" class="dropdown-item">JindoSDk 通过 jemalloc 控制内存上涨最佳实践</a>
+</li>
+    </ul>
+  </li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-toggle="modal" data-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../../python/pyjindo_quickstart/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../../jindosdk_download/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-light navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-toggle="collapse" data-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-secondary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-level="1"><a href="#jindo-golang-sdk-ossoss-hdfs" class="nav-link">使用 Jindo Golang SDK 访问阿里云 OSS/OSS-HDFS</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-level="2"><a href="#_1" class="nav-link">背景</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-level="2"><a href="#_2" class="nav-link">部署环境</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="jindo-golang-sdk-ossoss-hdfs">使用 Jindo Golang SDK 访问阿里云 OSS/OSS-HDFS<a class="headerlink" href="#jindo-golang-sdk-ossoss-hdfs" title="Permanent link">§</a></h1>
+<h2 id="_1">背景<a class="headerlink" href="#_1" title="Permanent link">§</a></h2>
+<p>本文指导如何使用 Jindo Golang SDK 操作 OSS/OSS-HDFS。</p>
+<h2 id="_2">部署环境<a class="headerlink" href="#_2" title="Permanent link">§</a></h2>
+<h3 id="golang-sdk-demo">下载 Golang SDK Demo<a class="headerlink" href="#golang-sdk-demo" title="Permanent link">§</a></h3>
+<ol>
+<li>
+<p>下载 jindo-gosdk-demo <a href="http://jindodata-binary.oss-cn-shanghai.aliyuncs.com/release/6.10.7/jindo-gosdk-demo.tar.gz">下载链接</a>。</p>
+</li>
+<li>
+<p>本 Demo 以 Golang 1.20 版本 在 Linux 平台使用为例，多平台使用可参考<a href="../../jindosdk_deployment_multi_platform/">多平台部署文档</a> 自行替换 <code>jindo/libjindosdk_go.so</code></p>
+</li>
+</ol>
+<pre><code>.
+├── Gopkg.lock
+├── Gopkg.toml
+├── README.md
+├── go.mod
+├── jindo
+│   ├── jindo_const.go
+│   ├── jindo_error.go
+│   ├── jindo_filesystem.go
+│   ├── jindo_reader.go
+│   ├── jindo_util.go
+│   ├── jindo_wrapper.go
+│   ├── jindo_writer.go
+│   └── libjindosdk_go.so
+└── main.go
+
+2 directories, 13 files
+</code></pre>
+<h3 id="golang-demo">Golang Demo 程序<a class="headerlink" href="#golang-demo" title="Permanent link">§</a></h3>
+<p><strong>注意</strong>：需替换 endpoint、accessKeyId、accessKeySecret、user、bucket等参数。</p>
+<pre><code class="language-golang">package main
+
+import (
+    &quot;bytes&quot;
+    &quot;fmt&quot;
+    &quot;jindo-gosdk-demo/jindo&quot;
+    &quot;strings&quot;
+    &quot;time&quot;
+)
+
+func main() {
+    option := map[string]string{
+        jindo.JdoOptLoggerDir:            &quot;/tmp/&quot;,
+        jindo.JdoOptLoggerAppender:       &quot;file&quot;,
+        jindo.JdoOptLoggerLevel:          &quot;2&quot;,
+        jindo.JdoOptLoggerVerbose:        &quot;0&quot;,
+        jindo.JdoOptLoggerSync:           &quot;true&quot;,
+        jindo.JdoOptLoggerProgram:        &quot;jindo-gosdk-demo&quot;,
+        jindo.JdoOptOssEndpoint:          &quot;&lt;your oss/oss-hdfs endpoint&gt;&quot;,
+        jindo.JdoOptOssSecondLevelDomain: &quot;true&quot;,
+        jindo.JdoOptOssDataLakeStorage:   &quot;true&quot;,
+        jindo.JdoOptOssAccessKeyId:       &quot;&lt;your access key id&gt;&quot;,
+        jindo.JdoOptOssAccessKeySecret:   &quot;&lt;your access key secret&gt;&quot;,
+    }
+    user := &quot;&lt;your user name&gt;&quot;
+    bucket := &quot;&lt;your oss/oss-hdfs bucket name&gt;&quot;
+    rootPath := &quot;oss://&quot; + bucket + &quot;/&quot;
+    testDir := rootPath + &quot;test-go-example/&quot;
+
+    // init sdk
+    fs := jindo.NewJdoFileSystem()
+    if err := fs.Init(rootPath, user, option); err != nil {
+        panic(err.Message)
+    }
+    defer fs.Free()
+
+    // clean testDir
+    _ = fs.Remove(testDir, true)
+
+    // mkdir testDir
+    if err := fs.Mkdir(testDir, false); err != nil {
+        fmt.Printf(&quot;failed to mkdir, %d: %s\n&quot;, err.Code, err.Message)
+    } else {
+        fmt.Printf(&quot;success to mkdir\n&quot;)
+    }
+
+    // write 10 files (each size 10MB) under testDir
+    data := strings.Repeat(&quot;abcd&quot;, 1024*1024*10)
+    current := time.Now().Unix()
+    for idx := 0; idx &lt; 10; idx++ {
+        path := fmt.Sprintf(testDir+&quot;test_%d_%d&quot;, current, idx)
+        writer, err := fs.OpenWriter(path, 1024*1024)
+        if err != nil {
+            panic(err.Message)
+        }
+        start := time.Now().Unix()
+        if cnt, err := writer.Write(bytes.NewReader([]byte(data))); err != nil {
+            panic(err.Message)
+        } else if err := writer.Flush(); err != nil {
+            panic(err.Message)
+        } else {
+            writer.Free()
+            fmt.Printf(&quot;success to write %d: %d, takes: %d sec\n&quot;, idx, cnt, time.Now().Unix()-start)
+        }
+    }
+
+    // chmod 777 to testDir
+    err := fs.SetPermission(testDir, 0777)
+    if err != nil {
+        panic(err.Message)
+    }
+
+    // chown testDir to testuser &amp; testgroup
+    err = fs.SetOwner(testDir, &quot;testuser&quot;, &quot;testgroup&quot;)
+    if err != nil {
+        panic(err.Message)
+    }
+
+    // getFileInfo of testDir
+    fileInfo, err := fs.GetFileInfo(testDir)
+    if err != nil {
+        panic(err.Message)
+    }
+    if !fileInfo.IsDir() {
+        panic(testDir + &quot; should be dir&quot;)
+    }
+    fmt.Printf(&quot;success to getInfo %s, user %s, group %s, Length %d, Mtime %d, Atime %d\n&quot;,
+        fileInfo.Name, fileInfo.User, fileInfo.Group, fileInfo.Length, fileInfo.MTimeMilliSec, fileInfo.ATimeMilliSec)
+
+    // read 10 files (each size 10MB) under testDir
+    for idx := 0; idx &lt; 10; idx++ {
+        path := fmt.Sprintf(testDir+&quot;test_%d_%d&quot;, current, idx)
+        fileInfo, err := fs.GetFileInfo(path)
+        if err != nil {
+            panic(err.Message)
+        }
+        if !fileInfo.IsFile() {
+            panic(path + &quot; should be file&quot;)
+        }
+        fmt.Printf(&quot;success to getInfo %s, user %s, group %s, Length %d, Mtime %d, Atime %d\n&quot;,
+            fileInfo.Name, fileInfo.User, fileInfo.Group, fileInfo.Length, fileInfo.MTimeMilliSec, fileInfo.ATimeMilliSec)
+    }
+
+    // listDir non-recursive
+    listResult, err := fs.ListDir(testDir, false)
+    if err != nil {
+        panic(err.Message)
+    }
+    if listResult == nil || len(listResult.Infos) != 10 {
+        panic(&quot;listResult of &quot; + testDir + &quot; should be 10&quot;)
+    }
+    for idx := 0; idx &lt; 10; idx++ {
+        fileInfo := listResult.Infos[idx]
+        fmt.Printf(&quot;success to listResult of %d, name %s, user %s, group %s, Length %d, Mtime %d, Atime %d\n&quot;,
+            idx, fileInfo.Name, fileInfo.User, fileInfo.Group, fileInfo.Length, fileInfo.MTimeMilliSec, fileInfo.ATimeMilliSec)
+    }
+
+    // listDir iterative
+    marker := &quot;&quot;
+    for idx := 0; idx &lt; 10; idx++ {
+        listResult, err := fs.ListDirIterative(testDir, false, 1, marker)
+        if err != nil {
+            panic(err.Message)
+        }
+        if listResult == nil || len(listResult.Infos) != 1 {
+            panic(&quot;listResult of &quot; + testDir + &quot; should be 11&quot;)
+        }
+        fileInfo := listResult.Infos[0]
+        fmt.Printf(&quot;success to listResult of %d, name %s, user %s, group %s, Length %d, Mtime %d, Atime %d\n&quot;,
+            idx, fileInfo.Name, fileInfo.User, fileInfo.Group, fileInfo.Length, fileInfo.MTimeMilliSec, fileInfo.ATimeMilliSec)
+        marker = listResult.NextMarker
+    }
+
+    // getContentSummary
+    contentSummary, err := fs.GetContentSummary(testDir, false)
+    if err != nil {
+        panic(err.Message)
+    }
+    fmt.Printf(&quot;success to getContentSummary oss://jindosdk-gosdk-demo-bucket/test-gosdk-nextarch/, FileSize %d, FileCount %d, DirCount %d\n&quot;,
+        contentSummary.FileSize, contentSummary.FileCount, contentSummary.DirCount)
+
+    // read 10 files (each size 10MB) written under testDir
+    for idx := 0; idx &lt; 10; idx++ {
+        path := fmt.Sprintf(testDir+&quot;test_%d_%d&quot;, current, idx)
+        reader, err := fs.OpenReader(path, 1024*1024)
+        if err != nil {
+            panic(err.Message)
+        }
+        start := time.Now().Unix()
+        buffer := make([]byte, 1024*1024*4*10)
+        if cnt, err := reader.Read(bytes.NewBuffer(buffer)); err != nil {
+            panic(err.Message)
+        } else {
+            reader.Free()
+            fmt.Printf(&quot;success to read %d: %d, takes: %d sec\n&quot;, idx, cnt, time.Now().Unix()-start)
+        }
+    }
+
+    // remove testDir
+    if err := fs.Remove(testDir, true); err != nil {
+        fmt.Printf(&quot;failed to remove, %d: %s\n&quot;, err.Code, err.Message)
+    } else {
+        fmt.Printf(&quot;success to remove\n&quot;)
+    }
+}
+</code></pre>
+<h3 id="_3">编译测试<a class="headerlink" href="#_3" title="Permanent link">§</a></h3>
+<pre><code class="language-bash">cd jindo-gosdk-demo
+go build
+LD_LIBRARY_PATH=./jindo ./jindo-gosdk-demo
+</code></pre>
+<h3 id="_4">执行结果<a class="headerlink" href="#_4" title="Permanent link">§</a></h3>
+<pre><code>success to mkdir
+success to write 0: 41943040, takes: 1 sec
+success to write 1: 41943040, takes: 2 sec
+success to write 2: 41943040, takes: 2 sec
+success to write 3: 41943040, takes: 1 sec
+success to write 4: 41943040, takes: 2 sec
+success to write 5: 41943040, takes: 2 sec
+success to write 6: 41943040, takes: 1 sec
+success to write 7: 41943040, takes: 2 sec
+success to write 8: 41943040, takes: 2 sec
+success to write 9: 41943040, takes: 1 sec
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example, user testuser, group testuser, Length 0, Mtime 1744686630369, Atime 0
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_0, user warlock, group warlock, Length 41943040, Mtime 1744686616545, Atime 1744686615728
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_1, user warlock, group warlock, Length 41943040, Mtime 1744686618285, Atime 1744686616580
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_2, user warlock, group warlock, Length 41943040, Mtime 1744686620061, Atime 1744686618288
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_3, user warlock, group warlock, Length 41943040, Mtime 1744686621733, Atime 1744686620064
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_4, user warlock, group warlock, Length 41943040, Mtime 1744686623446, Atime 1744686621737
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_5, user warlock, group warlock, Length 41943040, Mtime 1744686625144, Atime 1744686623450
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_6, user warlock, group warlock, Length 41943040, Mtime 1744686626853, Atime 1744686625148
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_7, user warlock, group warlock, Length 41943040, Mtime 1744686628758, Atime 1744686626857
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_8, user warlock, group warlock, Length 41943040, Mtime 1744686630366, Atime 1744686628761
+success to getInfo oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_9, user warlock, group warlock, Length 41943040, Mtime 1744686631976, Atime 1744686630369
+success to listResult of 0, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_0, user warlock, group warlock, Length 41943040, Mtime 1744686616545, Atime 1744686615728
+success to listResult of 1, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_1, user warlock, group warlock, Length 41943040, Mtime 1744686618285, Atime 1744686616580
+success to listResult of 2, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_2, user warlock, group warlock, Length 41943040, Mtime 1744686620061, Atime 1744686618288
+success to listResult of 3, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_3, user warlock, group warlock, Length 41943040, Mtime 1744686621733, Atime 1744686620064
+success to listResult of 4, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_4, user warlock, group warlock, Length 41943040, Mtime 1744686623446, Atime 1744686621737
+success to listResult of 5, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_5, user warlock, group warlock, Length 41943040, Mtime 1744686625144, Atime 1744686623450
+success to listResult of 6, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_6, user warlock, group warlock, Length 41943040, Mtime 1744686626853, Atime 1744686625148
+success to listResult of 7, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_7, user warlock, group warlock, Length 41943040, Mtime 1744686628758, Atime 1744686626857
+success to listResult of 8, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_8, user warlock, group warlock, Length 41943040, Mtime 1744686630366, Atime 1744686628761
+success to listResult of 9, name oss://jindosdk-gosdk-demo-bucket/test-go-example/test_1744686615_9, user warlock, group warlock, Length 41943040, Mtime 1744686631976, Atime 1744686630369
+success to getContentSummary oss://jindosdk-gosdk-demo-bucket/test-gosdk-nextarch/, FileSize 419430400, FileCount 10, DirCount 1
+success to read 0: 41943040, takes: 0 sec
+success to read 1: 41943040, takes: 2 sec
+success to read 2: 41943040, takes: 2 sec
+success to read 3: 41943040, takes: 2 sec
+success to read 4: 41943040, takes: 1 sec
+success to read 5: 41943040, takes: 2 sec
+success to read 6: 41943040, takes: 2 sec
+success to read 7: 41943040, takes: 1 sec
+success to read 8: 41943040, takes: 2 sec
+success to read 9: 41943040, takes: 2 sec
+success to remove
+</code></pre>
+<h3 id="_5">内存占用优化<a class="headerlink" href="#_5" title="Permanent link">§</a></h3>
+<p>如果发现常驻服务，内存缓慢上升。大概率是因为 Jindo Golang SDK 的核心实现使用了 cgo，而默认的 glibc 内存分配器在并发情况下存在大量脏页未及时回收，因此建议使用 jemalloc 或者 tcmalloc 来优化内存占用。</p>
+<h4 id="1">使用方式1<a class="headerlink" href="#1" title="Permanent link">§</a></h4>
+<p>使用方式如下，编译/部署环境中要提前安装tcmalloc、jemalloc。以tcmalloc为例。</p>
+<pre><code class="language-shell">yum install gperftools gperftools-devel
+</code></pre>
+<p>修改 <code>jindo/jindo_wrapper.go</code> 中的 LDFLAGS这里带上 -ltcmalloc，如：</p>
+<pre><code class="language-golang">#cgo LDFLAGS: -L${SRCDIR}/ -ljindosdk_go -ltcmalloc
+</code></pre>
+<p>重新编译运行</p>
+<h4 id="2">使用方式2<a class="headerlink" href="#2" title="Permanent link">§</a></h4>
+<p>用LD_PRELOAD的方式，直接运行即可。以 jemalloc 为例，在启动前带上 LD_PRELOAD 及 MALLOC_CONF 两个环境变量。如：</p>
+<pre><code class="language-shell">export LD_PRELOAD=/opt/apps/JINDOSDK/jindosdk-current/lib/native/libjemalloc.so
+export MALLOC_CONF=percpu_arena:percpu,lg_tcache_max:12,dirty_decay_ms:5000,muzzy_decay_ms:5000 
+LD_LIBRARY_PATH=./jindo ./jindo-gosdk-demo
+</code></pre></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+                <p>Copyright &copy; 2024 AlibabaCloud</p>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../../js/jquery-3.6.0.min.js"></script>
+        <script src="../../../js/bootstrap.min.js"></script>
+        <script>
+            var base_url = "../../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../../js/base.js"></script>
+        <script src="../../../search/main.js"></script>
+        <script src="../../../js/version-select.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span><span class="sr-only">Close</span></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
