@@ -35,6 +35,9 @@ plugins:
       version_selector: true
       exclude_from_nav: ["images", "js", "css", "fonts", "img"]
 
+hooks:
+  - mkdocs_hooks.py
+
 nav:
   - Home: README.md
   - Overview:
